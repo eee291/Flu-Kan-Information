@@ -1,9 +1,10 @@
 # Flu-Kan-information-
 Some RE work. Information has to be double checked. 
 
-# [This Repo Holds Notes for AI] — CAN Bus & UDS Research
+# This Repo Holds Notes for AI — 
+CAN Bus, UDS and ECUs Function Research
 
-Independent reverse-engineering notes, custom `.dbc` definitions, and Unified Diagnostic Services (UDS) behavioral documentation for **[Vehicle / ECU Platform]**.
+Independent reverse-engineering notes, custom `.dbc` definitions, and Unified Diagnostic Services (UDS) behavioral documentation for **Z.E 22kwh Vehicles**.
 
 > **⚠️ WARNING: HIGH-VOLTAGE, SAFETY & LEGAL DISCLAIMER**
 > * **Research Only:** All information in this repository is provided strictly for educational, interoperability, and off-road/bench research purposes.
@@ -47,8 +48,8 @@ Licensed under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.
 
 ## Commercial Licensing / Inquiries
 
-If you represent a business, toolmaker, or commercial project and wish to request permission or a separate license, contact **[eee291]**.
+If you represent a business, toolmaker, or commercial project and wish to request permission or a separate license, contact **eee291**.
 
 ---
 
-*Copyright © [2027] [eee291]. All rights not explicitly granted above are reserved.*
+*Copyright © 2027 eee291. All rights not explicitly granted above are reserved.*
