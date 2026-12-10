@@ -1,0 +1,208 @@
+VERSION ""
+NS_ :
+BS_:
+BU_: TCU EVC BCM_SCH USM_UPC Brake_ABS Cluster ECM EPS_ECU LBC_BMS Multimedia_TomTom OBD_Tester
+
+BO_ 1588 TCU_TX_634_CAN0_Veh: 4 TCU
+ SG_ TCU_Cmd_ModeD_S4D : 6|2@1+ (1.0,0.0) [0|3] "" BCM_SCH
+ SG_ TCU_SchedTimer_Flag_S4B : 8|1@1+ (1.0,0.0) [0|1] "" BCM_SCH
+ SG_ TCU_SchedTimer_15min_S4C : 9|7@1+ (15.0,0.0) [0|1905] "min" BCM_SCH
+ SG_ TCU_RequestSummary_S47 : 16|2@1+ (1.0,0.0) [0|3] "" BCM_SCH
+ SG_ TCU_RemoteStart_CmdC_S48 : 18|2@1+ (1.0,0.0) [0|3] "" BCM_SCH
+ SG_ TCU_RemoteMode_CmdB_S49 : 20|2@1+ (1.0,0.0) [0|3] "" BCM_SCH
+ SG_ TCU_RemoteHvacChg_CmdA_S4A : 22|2@1+ (1.0,0.0) [0|3] "" BCM_SCH
+ SG_ TCU_CompanionMode_S4E : 29|2@1+ (1.0,0.0) [0|3] "" BCM_SCH
+
+BO_ 1947 TCU_TX_79B_DiagReq_CAN0_Veh: 8 TCU
+ SG_ ISO_TP_DiagReq_LBC_Dynamic : 0|64@1+ (1.0,0.0) [0|0] "" LBC_BMS
+
+BO_ 2010 TCU_TX_7DA_DiagResp_CAN0_Veh: 8 TCU
+ SG_ ISO_TP_DiagResp_From_TCU : 0|64@1+ (1.0,0.0) [0|0] "" OBD_Tester
+
+BO_ 1994 TCU_RX_7CA_DiagReq_CAN0_Veh: 8 OBD_Tester
+ SG_ ISO_TP_DiagReq_To_TCU : 0|64@1+ (1.0,0.0) [0|0] "" TCU
+
+BO_ 1979 TCU_RX_7BB_DiagResp_CAN0_Veh: 8 LBC_BMS
+ SG_ ISO_TP_DiagResp_LBC_Dynamic : 0|64@1+ (1.0,0.0) [0|0] "" TCU
+
+BO_ 1619 TCU_RX_653_CAN0_Veh: 8 BCM_SCH
+ SG_ SCH_CANHS_ChargeInProgress : 6|1@1+ (1.0,0.0) [0|1] "" TCU
+ SG_ SCH_CANHS_AuxBit3 : 11|1@1+ (1.0,0.0) [0|1] "" TCU
+ SG_ SCH_CANHS_HVBatHealth : 14|2@1+ (1.0,0.0) [0|3] "" TCU
+
+BO_ 1651 TCU_RX_673_CAN0_Veh: 8 BCM_SCH
+ SG_ MMI_SCH_TotalConsumption_Hi : 0|3@1+ (1.0,0.0) [0|7] "" TCU
+ SG_ MMI_SCH_ChargingPlugConnected : 3|3@1+ (1.0,0.0) [0|7] "" TCU
+ SG_ MMI_SCH_ETAlertETSDefault : 10|3@1+ (1.0,0.0) [0|7] "" TCU
+ SG_ MMI_SCH_TotalConsumption_Lo : 13|3@1+ (1.0,0.0) [0|7] "" TCU
+
+BO_ 1623 TCU_RX_657_CAN0_Veh: 2 BCM_SCH
+ SG_ PEB_status_from_CAN_ETS : 0|8@1+ (1.0,0.0) [0|7] "" TCU
+ SG_ Charge_Management_status_for_ETS : 8|4@1+ (1.0,0.0) [0|3] "" TCU
+ SG_ MMI_SCH_HVBatteryEnergyLevel : 12|2@1+ (1.0,0.0) [0|3] "" TCU
+
+BO_ 860 TCU_RX_35C_CAN0_Veh: 8 BCM_SCH
+ SG_ USM_14V_Voltage_measure : 0|6@1+ (0.0625,0.0) [0|4] "V" TCU
+ SG_ MMI_SCH_AverageConsumption_Hi : 3|1@1+ (1.0,0.0) [0|1] "" TCU
+ SG_ MMI_SCH_HVBatteryLow : 6|2@1+ (1.0,0.0) [0|3] "" TCU
+ SG_ MMI_SCH_AverageConsumption_Lo : 15|1@1+ (1.0,0.0) [0|1] "" TCU
+ SG_ MMI_SCH_VehicleAutonomy_Hi : 32|8@1+ (8.0,0.0) [0|2040] "km" TCU
+ SG_ MMI_SCH_VehicleAutonomy_Lo : 45|3@1+ (1.0,0.0) [0|7] "km" TCU
+
+BO_ 1502 TCU_RX_5DE_CAN0_Veh: 8 BCM_SCH
+ SG_ MMI_SCH_ElectricalChargingType : 16|3@1+ (1.0,0.0) [0|7] "" TCU
+
+BO_ 1518 TCU_RX_5EE_CAN0_Veh: 8 BCM_SCH
+ SG_ BCM_absent_and_vehicle_stopped : 16|8@1+ (1.0,0.0) [0|1] "" TCU
+ SG_ Comfort_mode_disabled_SlowChg_Hi : 24|8@1+ (1.0,0.0) [0|255] "min" TCU
+ SG_ MMI_SCH_SlowChargeRemaining_Lo : 32|8@1+ (1.0,0.0) [0|255] "min" TCU
+
+BO_ 1618 TCU_RX_652_CAN0_Veh: 8 EVC
+ SG_ Motor_Alert_MMI_request : 8|8@1+ (1.0,0.0) [0|3] "" TCU
+ SG_ Electrical_Machine_Func_B3_32 : 26|2@1+ (1.0,0.0) [0|3] "" TCU
+ SG_ Electrical_Machine_Func_B3_54 : 28|2@1+ (1.0,0.0) [0|3] "" TCU
+ SG_ Insulation_Alert_MMI_B4 : 32|6@1+ (1.0,0.0) [0|63] "" TCU
+ SG_ RawSig_B5_652 : 40|8@1+ (1.0,0.0) [0|255] "" TCU
+ SG_ QuickDropUnlocked_Alert_MMI : 48|2@1+ (1.0,0.0) [0|3] "" TCU
+
+BO_ 502 TCU_RX_1F6_CAN0_Veh: 8 EVC
+ SG_ K_PlugConnected_bcb_status : 0|8@1+ (1.0,0.0) [0|7] "" TCU
+ SG_ Network14V_DCDC_Auth_Bits54 : 12|2@1+ (1.0,0.0) [0|3] "" TCU
+ SG_ Brake_pedal_close_active_switch : 16|8@1+ (1.0,0.0) [0|2] "" TCU
+ SG_ Memorized_reason_of_Starting_Ref : 24|8@1+ (1.0,0.0) [0|6] "" TCU
+
+BO_ 1063 TCU_RX_427_CAN0_Veh: 8 EVC
+ SG_ QuickDrop_Lock_B0_32 : 2|2@1+ (1.0,0.0) [0|3] "" TCU
+ SG_ QuickDrop_Lock_B0_54 : 4|2@1+ (1.0,0.0) [0|3] "" TCU
+ SG_ QuickDrop_Lock_B0_76 : 6|2@1+ (1.0,0.0) [0|3] "" TCU
+ SG_ Minimum_gasoline_Level_B3_53 : 27|3@1+ (1.0,0.0) [0|7] "" TCU
+ SG_ RawSig_427_B6_Hi : 48|8@1+ (4.0,0.0) [0|1020] "" TCU
+ SG_ RawSig_427_B7_Bit5 : 61|1@1+ (1.0,0.0) [0|1] "" TCU
+ SG_ RawSig_427_B7_Lo : 62|2@1+ (1.0,0.0) [0|3] "" TCU
+
+BO_ 1070 TCU_RX_42E_CAN0_Veh: 8 EVC
+ SG_ JB_PTC_Interlock_status : 8|8@1+ (1.0,0.0) [0|3] "" TCU
+ SG_ Caution_flag_HVBatteryFailure : 16|8@1+ (1.0,0.0) [0|3] "" TCU
+ SG_ LBC_fonctionning_state : 32|8@1+ (1.0,0.0) [0|7] "" TCU
+
+BO_ 1624 TCU_RX_658_CAN0_Veh: 8 EVC
+ SG_ HV_LBC_current_measure : 32|8@1+ (0.25,-8191.875) [0|0] "A" TCU
+
+BO_ 1637 TCU_RX_665_CAN0_Veh: 8 USM_UPC
+ SG_ USM_APCLineStatus_Lo : 40|6@1+ (2.0,0.0) [0|126] "" TCU
+ SG_ USM_Byte5_Bits76 : 46|2@1+ (1.0,0.0) [0|3] "" TCU
+ SG_ USM_APCLineStatus_Bit0 : 55|1@1+ (1.0,0.0) [0|1] "" TCU
+
+BO_ 578 TCU_RX_242_CAN0_Veh: 7 Brake_ABS
+ SG_ Brake_Status_Bits10 : 0|2@1+ (1.0,0.0) [0|3] "" TCU
+ SG_ Brake_ASRMalfunction : 2|1@1+ (1.0,0.0) [0|1] "" TCU
+ SG_ Brake_MSRDisabled : 4|1@1+ (1.0,0.0) [0|1] "" TCU
+ SG_ Brake_MSRinRegulation : 5|1@1+ (1.0,0.0) [0|1] "" TCU
+ SG_ Brake_ASRinRegulation : 6|1@1+ (1.0,0.0) [0|1] "" TCU
+ SG_ Brake_ABSinRegulation : 7|1@1+ (1.0,0.0) [0|1] "" TCU
+ SG_ Brake_Byte1_Bit7 : 15|1@1+ (1.0,0.0) [0|1] "" TCU
+
+BO_ 666 TCU_RX_29A_CAN0_Veh: 6 Brake_ABS
+ SG_ VehicleSpeed_Odo_Byte4 : 32|8@1+ (1.0,0.0) [0|255] "" TCU
+ SG_ VehicleSpeed_Odo_Byte5 : 40|8@1+ (1.0,0.0) [0|255] "" TCU
+
+BO_ 1495 TCU_RX_5D7_CAN0_Veh: 7 BCM_Cluster
+ SG_ BCM_DiagMuxOn : 0|1@1+ (1.0,0.0) [0|1] "" TCU
+ SG_ BCM_CloseActiveBrakeSwitch : 1|1@1+ (1.0,0.0) [0|1] "" TCU
+ SG_ BCM_ExternalTemp_84 : 16|8@1+ (1.0,-40.0) [-40|215] "degC" TCU
+
+BO_ 1695 TCU_RX_69F_CAN0_Veh: 8 ECM
+ SG_ ECM_RawPedal : 0|8@1+ (1.0,0.0) [0|255] "" TCU
+ SG_ ECM_EngineStatus_84 : 8|8@1+ (1.0,0.0) [0|255] "" TCU
+
+BO_ 1592 TCU_RX_638_CAN0_Veh: 8 Vehicle_ECU
+ SG_ Frame638_10bit_B1_B2 : 8|16@1+ (1.0,0.0) [0|1023] "" TCU
+ SG_ Frame638_12bit_B2_B3 : 16|16@1+ (1.0,0.0) [0|4095] "" TCU
+
+BO_ 1591 TCU_RX_637_CAN0_Veh: 8 Vehicle_ECU
+ SG_ Frame637_Byte4 : 32|8@1+ (1.0,0.0) [0|255] "" TCU
+ SG_ Frame637_12bit_B5_B6 : 40|16@1+ (1.0,0.0) [0|4095] "" TCU
+
+BO_ 1627 TCU_RX_65B_CAN0_Veh: 8 Vehicle_ECU
+ SG_ Frame65B_Byte3 : 24|8@1+ (1.0,0.0) [0|255] "" TCU
+
+BO_ 1580 TCU_RX_62C_CAN0_Veh: 8 Vehicle_ECU
+ SG_ Frame62C_Byte0_Bits76 : 6|2@1+ (1.0,0.0) [0|3] "" TCU
+
+BO_ 809 TCU_TX_329_CAN1_MMI: 8 TCU
+ SG_ TCU_MMI_Heartbeat_1000ms : 0|64@1+ (1.0,0.0) [0|0] "" Multimedia_TomTom
+
+BO_ 810 TCU_TX_32A_CAN1_MMI: 4 TCU
+ SG_ TCU_MMI_Status_32A : 0|32@1+ (1.0,0.0) [0|0] "" Multimedia_TomTom
+
+BO_ 780 TCU_TX_30C_CAN1_MMI: 6 TCU
+ SG_ TCU_MMI_Data_30C : 0|48@1+ (1.0,0.0) [0|0] "" Multimedia_TomTom
+
+BO_ 781 TCU_TX_30D_CAN1_MMI: 8 TCU
+ SG_ TCU_MMI_Data_30D : 0|64@1+ (1.0,0.0) [0|0] "" Multimedia_TomTom
+
+BO_ 782 TCU_TX_30E_CAN1_MMI: 8 TCU
+ SG_ TCU_MMI_Data_30E : 0|64@1+ (1.0,0.0) [0|0] "" Multimedia_TomTom
+
+BO_ 783 TCU_TX_30F_CAN1_MMI: 8 TCU
+ SG_ TCU_MMI_Data_30F : 0|64@1+ (1.0,0.0) [0|0] "" Multimedia_TomTom
+
+BO_ 784 TCU_TX_310_CAN1_MMI: 8 TCU
+ SG_ TCU_MMI_Data_310 : 0|64@1+ (1.0,0.0) [0|0] "" Multimedia_TomTom
+
+BO_ 785 TCU_TX_311_CAN1_MMI: 8 TCU
+ SG_ TCU_MMI_Data_311 : 0|64@1+ (1.0,0.0) [0|0] "" Multimedia_TomTom
+
+BO_ 786 TCU_TX_312_CAN1_MMI: 4 TCU
+ SG_ TCU_MMI_Data_312 : 0|32@1+ (1.0,0.0) [0|0] "" Multimedia_TomTom
+
+BO_ 787 TCU_TX_313_CAN1_MMI: 8 TCU
+ SG_ TCU_MMI_Data_313 : 0|64@1+ (1.0,0.0) [0|0] "" Multimedia_TomTom
+
+BO_ 802 TCU_TX_322_CAN1_MMI: 7 TCU
+ SG_ TCU_MMI_Sched_322 : 0|56@1+ (1.0,0.0) [0|0] "" Multimedia_TomTom
+
+BO_ 803 TCU_TX_323_CAN1_MMI: 8 TCU
+ SG_ TCU_MMI_Sched_323 : 0|64@1+ (1.0,0.0) [0|0] "" Multimedia_TomTom
+
+BO_ 804 TCU_TX_324_CAN1_MMI: 8 TCU
+ SG_ TCU_MMI_Sched_324 : 0|64@1+ (1.0,0.0) [0|0] "" Multimedia_TomTom
+
+BO_ 1948 TCU_TX_79C_DiagReq_CAN1_MMI: 8 TCU
+ SG_ ISO_TP_DiagReq_CAN1_MMI : 0|64@1+ (1.0,0.0) [0|0] "" Multimedia_TomTom
+
+BO_ 1980 TCU_RX_7BC_DiagResp_CAN1_MMI: 8 Multimedia_TomTom
+ SG_ ISO_TP_DiagResp_CAN1_MMI : 0|64@1+ (1.0,0.0) [0|0] "" TCU
+
+CM_ BO_ 1588 "TCU Master Periodic Command & Status Frame on CAN-V (100ms period, RAM 0x3427..0x342A, Trigger 0x340E Bit 2)";
+CM_ SG_ 1588 TCU_Cmd_ModeD_S4D "SetCanSignal 0x004D (PC:0x00BC46), RAM 0x3427 Bits 7..6, init 0";
+CM_ SG_ 1588 TCU_SchedTimer_Flag_S4B "SetCanSignal 0x004B (PC:0x00BC1C), RAM 0x3428 Bit 0, init 0";
+CM_ SG_ 1588 TCU_SchedTimer_15min_S4C "SetCanSignal 0x004C (PC:0x00BC32), RAM 0x3428 Bits 7..1 from RAM 0x4C7E (0..95 = 00:00..23:45, 127/0x7F = Timer Off -> Byte1=0xFE)";
+CM_ SG_ 1588 TCU_RequestSummary_S47 "SetCanSignal 0x0047 (PC:0x00BBBA), RAM 0x3429 Bits 1..0 from RAM 0x4CA0 (Auto-calculated at PC:0x00EBE0: 0=Idle, 1=Mode2, 2=Active)";
+CM_ SG_ 1588 TCU_RemoteStart_CmdC_S48 "SetCanSignal 0x0048 (PC:0x00BBD2), RAM 0x3429 Bits 3..2 (0=Idle, 1=Start [sets 0x4C59=1], 3=Sets 0x4C55=1)";
+CM_ SG_ 1588 TCU_RemoteMode_CmdB_S49 "SetCanSignal 0x0049 (PC:0x00BBEC), RAM 0x3429 Bits 5..4 from RAM 0x4C5C (3=Idle/Default, 1=ReqB, 2=ReqA)";
+CM_ SG_ 1588 TCU_RemoteHvacChg_CmdA_S4A "SetCanSignal 0x004A (PC:0x00BC06), RAM 0x3429 Bits 7..6 from RAM 0x4C88 (0=Idle, 1=Active1 [PC:0x010BA4], 2=Active2)";
+CM_ SG_ 1588 TCU_CompanionMode_S4E "SetCanSignal 0x004E (PC:0x00BC5A & PC:0x010C84), RAM 0x342A Bits 6..5 from RAM 0x4CBC (0=Idle/0x00, 1=0x20, 2=0x40)";
+CM_ SG_ 1619 SCH_CANHS_ChargeInProgress "PIC24 RAM 0x3B2D (XML $23121DF5), extracted at PC:0x009DC2";
+CM_ SG_ 1619 SCH_CANHS_HVBatHealth "PIC24 RAM 0x3B2E (XML $23121DF6), extracted at PC:0x009DA8";
+CM_ SG_ 1651 MMI_SCH_ChargingPlugConnected "PIC24 RAM 0x3B39 (XML $23121E01), extracted at PC:0x009C7C";
+CM_ SG_ 1651 MMI_SCH_TotalConsumption_Hi "PIC24 RAM 0x3B3A..0x3B3B (XML $23121E02), extracted at PC:0x009C54";
+CM_ SG_ 1651 MMI_SCH_ETAlertETSDefault "PIC24 RAM 0x3B3C (XML $23121E04), extracted at PC:0x009C42";
+CM_ SG_ 1623 MMI_SCH_HVBatteryEnergyLevel "PIC24 RAM 0x3B37 (XML $23121DFF), extracted at PC:0x009CB0";
+CM_ SG_ 860 MMI_SCH_VehicleAutonomy_Hi "PIC24 RAM 0x3B33..0x3B34 (XML $23121DFB, 9-bit range km), extracted at PC:0x009D00";
+CM_ SG_ 860 MMI_SCH_HVBatteryLow "PIC24 RAM 0x3B30 (XML $23121DF8), extracted at PC:0x009D6E";
+CM_ SG_ 1502 MMI_SCH_ElectricalChargingType "PIC24 RAM 0x3B38 (XML $23121E00), extracted at PC:0x009C8E";
+CM_ SG_ 1518 Comfort_mode_disabled_SlowChg_Hi "PIC24 RAM 0x3B35..0x3B36 (XML $23121DFD), extracted at PC:0x009CC8";
+CM_ SG_ 1637 USM_APCLineStatus_Lo "PIC24 RAM 0x3B6B (XML $23121E33, Ignition APC Line Status), extracted at PC:0x009812";
+
+VAL_ 1588 TCU_SchedTimer_15min_S4C 127 "No_Timer_Active_0xFE" ;
+VAL_ 1588 TCU_RequestSummary_S47 0 "Idle_00" 1 "Mode2_Active_01" 2 "Command_Active_10" 3 "Reserved_11" ;
+VAL_ 1588 TCU_RemoteStart_CmdC_S48 0 "Idle" 1 "Active_Start_4C59" 2 "Mode_2" 3 "Active_4C55" ;
+VAL_ 1588 TCU_RemoteMode_CmdB_S49 0 "Mode_0" 1 "Active_Mode_1" 2 "Active_Mode_2" 3 "Idle_Default" ;
+VAL_ 1588 TCU_RemoteHvacChg_CmdA_S4A 0 "Idle" 1 "Active_Cmd_1" 2 "Active_Cmd_2" 3 "Reserved" ;
+VAL_ 1588 TCU_CompanionMode_S4E 0 "Idle_0x00" 1 "Mode1_0x20" 2 "Mode2_0x40" 3 "Reserved" ;
+VAL_ 502 K_PlugConnected_bcb_status 0 "No plug connected" 2 "Plug connected, no button pressed" 4 "1 Plug connected, button pressed" 6 "2 Plugs connected" 7 "Unavailable" ;
+VAL_ 502 Network14V_DCDC_Auth_Bits54 0 "Not Authorized" 1 "Authorized" ;
+VAL_ 1070 LBC_fonctionning_state 0 "Not used" 1 "Slow Charge" 2 "Fast Charge" 3 "Init" 4 "Transitory" 5 "Normal" 7 "Unavailable" ;
+VAL_ 1623 PEB_status_from_CAN_ETS 0 "Starting up or power off" 2 "stand-by" 4 "power on" 7 "invalid" ;
+VAL_ 1623 Charge_Management_status_for_ETS 0 "NoActiveMode" 1 "SlowCharge" 2 "ZAMode" 3 "QuickCharge" ;

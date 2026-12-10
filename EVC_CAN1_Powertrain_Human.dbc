@@ -1,0 +1,319 @@
+VERSION ""
+NS_ :
+BS_:
+BU_: EVC Vehicle_ECU PEB_Inverter LBC_BMS BCB_Charger
+BO_ 341 EVC_RX_155_CAN1_Pwt: 8 Vehicle_ECU
+ SG_ RawSig_B0_d000a528 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ AC_compressor_Interlock_State__K : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B2_d0008fe2 : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte3_d0009e8f : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ K_StartingMode_BCM_req_input__K : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ K_StartingMode_BCM_req_input_B5 : 40|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ LBC_fonctionning_state__K_ECU_bh : 48|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ LBC_fonctionning_state__K_EC_B7 : 56|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 342 EVC_TX_156_CAN1_Pwt: 6 EVC
+ SG_ Quick_charge_stop__B_QCStop_ets : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B1_d0009f3d : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B2_d0009f3e : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte3_d0009f03 : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Interlock_JB_Charge__K_SQCharge : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Verlog_state__K_Verrlog_ets_stat : 40|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 343 EVC_TX_157_CAN1_Pwt: 6 EVC
+ SG_ RawSig_B0_d0009d5a : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ PreHeating_functionning_Authoriz : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte2_d0009f08 : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B3_d000898c : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte4_d0009f0a : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte5_d0009f0b : 40|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 406 EVC_RX_196_CAN1_Pwt: 8 Vehicle_ECU
+ SG_ Byte0_d0009e94 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B1_d0008962 : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ IVLD_of_the_signal_Pct__K_Pct_Us : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B3_d000895a : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte4_d0009e98 : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B5_d000a548 : 40|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte6_d0009e9a : 48|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B7_d0009e5a : 56|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 415 EVC_RX_19F_CAN1_Pwt: 8 Vehicle_ECU
+ SG_ RawSig_B0_d0009df2 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B1_d0009df1 : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Estimated_torque_of_the_electric : 16|8@1+ (1.0,-32768.0) [0|0] "N.m" EVC
+ SG_ Estimated_torque_of_the_elec_B3 : 24|8@1+ (1.0,-32768.0) [0|0] "N.m" EVC
+ SG_ HV_Network_discharge_request__K : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B5_d0009df3 : 40|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte6_d0009ea2 : 48|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ DCDC_Load__V_Pct_DCDC_LoadForBCM : 56|8@1+ (0.390625,0.0) [0|0] "%" EVC
+
+BO_ 417 EVC_RX_1A1_CAN1_Pwt: 5 Vehicle_ECU
+ SG_ HV_Network_discharge_Feedback__B : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ HV_Network_discharge_Feedbac_B1 : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Electrical_Motor_speed__N_em_mes : 16|8@1+ (10.0,-327675.0) [0|0] "rpm" EVC
+ SG_ Different_states_of_the_stand__K : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte4_d0009eb2 : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 455 EVC_RX_1C7_CAN1_Pwt: 4 Vehicle_ECU
+ SG_ Interlock_JB_cover__K_JunctBox_I : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ JB_AC_Interlock_status__K_JB_AC : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Charger_Bloc_functionning_state : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Charger_Bloc_functionning_st_B3 : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1058 EVC_RX_422_CAN1_Pwt: 8 Vehicle_ECU
+ SG_ Byte0_d000a598 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte1_d000a599 : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B2_d000a52e : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ 14V_voltage_request__V_Volt_14V : 24|8@1+ (0.05,12.0) [0|0] "V" EVC
+ SG_ 14V_DCDC_voltage_measure__Volt_1 : 32|8@1+ (0.1,4.0) [0|0] "V" EVC
+ SG_ Byte5_d000a59d : 40|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ DCDC_temperature_indicator__Temp : 48|8@1+ (1.0,0.0) [0|0] "%" EVC
+ SG_ RawSig_B7_d000a549 : 56|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1059 EVC_TX_423_CAN1_Pwt: 8 EVC
+ SG_ Driver_requests_synthesis__K_Sta : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B1_d0009f1b : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte2_d000a5ea : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ DID_3020 : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B4_d0009f34 : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Travelled_distance_cumulated_by : 40|8@1+ (0.0002,0.0) [0|0] "km" Vector__XXX
+ SG_ RawSig_B6_d0009f35 : 48|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B7_d000a51b : 56|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 1060 EVC_RX_424_CAN1_Pwt: 8 Vehicle_ECU
+ SG_ RawSig_B0_d000a537 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B1_d000a51e : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Available_discharge_power__P_Ava : 16|8@1+ (0.5,0.0) [0|0] "Kw" EVC
+ SG_ RawSig_B3_d000a50f : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B4_d000a544 : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ HV_LBC_current_measure__I_bhv_me : 40|8@1+ (0.25,-8191.875) [0|0] "A" EVC
+ SG_ RawSig_B6_d0009e51 : 48|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B7_d0009df8 : 56|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1061 EVC_RX_425_CAN1_Pwt: 8 Vehicle_ECU
+ SG_ Byte0_d000a588 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ K_StartingMode_BCM_req_input__K : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B2_d000a54a : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Different_states_of_quick_charge : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Different_states_of_quick_ch_B4 : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B5_d0008938 : 40|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B6_d000893c : 48|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B7_d000893c : 56|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1062 EVC_TX_426_CAN1_Pwt: 7 EVC
+ SG_ Byte0_d000a606 : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Bcb_Activation_failed_Flag_charg : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Heat_water_temperature__Temp_Wat : 16|8@1+ (1.0,-40.0) [0|0] "°C" Vector__XXX
+ SG_ Battery_voltage_14v__Vxx_vb : 24|8@1+ (0.01,0.0) [0|0] "V" Vector__XXX
+ SG_ Battery_voltage_14v__Vxx_vb_B4 : 32|8@1+ (0.01,0.0) [0|0] "V" Vector__XXX
+ SG_ Battery_voltage_14v__Vxx_vb_B5 : 40|8@1+ (0.01,0.0) [0|0] "V" Vector__XXX
+ SG_ Byte6_d000a60c : 48|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 1064 EVC_RX_428_CAN1_Pwt: 7 Vehicle_ECU
+ SG_ RawSig_B0_d000b28a : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B1_d000a556 : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B2_d000a527 : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B3_d000a557 : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B4_d000a511 : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ JB_PTC_Interlock_status__K_JB_PT : 40|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ JB_PTC_Interlock_status__K_J_B6 : 48|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1065 EVC_RX_429_CAN1_Pwt: 8 Vehicle_ECU
+ SG_ Slow_charge_current_request__I_O : 0|8@1+ (0.1,0.0) [0|0] "A" EVC
+ SG_ RawSig_B1_d000a522 : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B2_d0008fd8 : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B3_d000a524 : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B4_d000a521 : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B5_d000a523 : 40|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B6_d000a525 : 48|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B7_d000a526 : 56|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1068 EVC_RX_42C_CAN1_Pwt: 3 Vehicle_ECU
+ SG_ Byte0_d000a5c8 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte1_d000a5c9 : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B2_d000a52a : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1078 EVC_TX_436_CAN1_Pwt: 4 EVC
+ SG_ RawSig_B0_d0009f29 : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B1_d0005d20 : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B2_d0005d20 : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B3_d0005d20 : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 1093 EVC_RX_445_CAN1_Pwt: 7 Vehicle_ECU
+ SG_ RawSig_B0_d0009e50 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B1_d0009dfa : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B2_d0009e52 : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B3_d0009df9 : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B4_d000893a : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B5_d000893e : 40|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B6_d000893e : 48|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1271 EVC_RX_4F7_CAN1_Pwt: 8 Vehicle_ECU
+ SG_ Byte0_d000a560 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ BCB_water_temperature__Temp_Wate : 8|8@1+ (1.0,0.0) [0|0] "°C" EVC
+ SG_ Byte2_d000a562 : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B3_d0008936 : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte4_d000a564 : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Earth_plug_connection__B_EarthPl : 40|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B6_d000a533 : 48|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B7_d0009e55 : 56|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1625 EVC_RX_659_CAN1_Pwt: 4 Vehicle_ECU
+ SG_ Measure_of_the_speed_of__Pct_Cab : 0|8@1+ (2.0,0.0) [0|0] "%" EVC
+ SG_ Measure_of_the_speed_of__Pct_B1 : 8|8@1+ (2.0,0.0) [0|0] "%" EVC
+ SG_ Measure_of_the_speed_of__Pct_B2 : 16|8@1+ (2.0,0.0) [0|0] "%" EVC
+ SG_ Byte3_d000a5c7 : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+
+CM_ SG_ 341 RawSig_B0_d000a528 "Internal RAM 0xD000A528";
+CM_ SG_ 341 AC_compressor_Interlock_State__K "AC compressor Interlock State (K_Interlock_CI_status, DID $3377, 1-Hop via 0xD0009E1D)";
+CM_ SG_ 341 RawSig_B2_d0008fe2 "Internal RAM 0xD0008FE2";
+CM_ SG_ 341 Byte3_d0009e8f "Staging RAM 0xD0009E8F";
+CM_ SG_ 341 K_StartingMode_BCM_req_input__K "K_StartingMode_BCM_req input validity state (K_MngETS_Startmod_vld, DID $33C1, 2-Hop via 0xD0009E28)";
+CM_ SG_ 341 K_StartingMode_BCM_req_input_B5 "K_StartingMode_BCM_req input validity state (K_MngETS_Startmod_vld, DID $33C1, 2-Hop via 0xD0009E28)";
+CM_ SG_ 341 LBC_fonctionning_state__K_ECU_bh "LBC fonctionning state (K_ECU_bhv_status, DID $3202, 1-Hop via 0xD0008982)";
+CM_ SG_ 341 LBC_fonctionning_state__K_EC_B7 "LBC fonctionning state (K_ECU_bhv_status, DID $3202, 1-Hop via 0xD0008982)";
+CM_ SG_ 342 Quick_charge_stop__B_QCStop_ets "Quick charge stop (B_QCStop_ets_req, DID $3112, 1-Hop via 0xD0009D91)";
+CM_ SG_ 342 RawSig_B1_d0009f3d "Internal RAM 0xD0009F3D";
+CM_ SG_ 342 RawSig_B2_d0009f3e "Internal RAM 0xD0009F3E";
+CM_ SG_ 342 Byte3_d0009f03 "Staging RAM 0xD0009F03";
+CM_ SG_ 342 Interlock_JB_Charge__K_SQCharge "Interlock JB Charge (K_SQCharge_Interlock_status, DID $310E, 1-Hop via 0xD0009D94)";
+CM_ SG_ 342 Verlog_state__K_Verrlog_ets_stat "Verlog state (K_Verrlog_ets_status, DID $3001, 1-Hop via 0xD0009F98)";
+CM_ SG_ 343 RawSig_B0_d0009d5a "Internal RAM 0xD0009D5A";
+CM_ SG_ 343 PreHeating_functionning_Authoriz "PreHeating functionning Authorization (K_MngETS_PreHeating_Auth, DID $3331, 1-Hop via 0xD0009FF0)";
+CM_ SG_ 343 Byte2_d0009f08 "Staging RAM 0xD0009F08";
+CM_ SG_ 343 RawSig_B3_d000898c "Internal RAM 0xD000898C";
+CM_ SG_ 343 Byte4_d0009f0a "Staging RAM 0xD0009F0A";
+CM_ SG_ 343 Byte5_d0009f0b "Staging RAM 0xD0009F0B";
+CM_ SG_ 406 Byte0_d0009e94 "Staging RAM 0xD0009E94";
+CM_ SG_ 406 RawSig_B1_d0008962 "Internal RAM 0xD0008962";
+CM_ SG_ 406 IVLD_of_the_signal_Pct__K_Pct_Us "IVLD of the signal Pct_UserSOC_bhv_est (K_Pct_UserSOC_bhv_vld, DID $33C2, 1-Hop via 0xD0009E27)";
+CM_ SG_ 406 RawSig_B3_d000895a "Internal RAM 0xD000895A";
+CM_ SG_ 406 Byte4_d0009e98 "Staging RAM 0xD0009E98";
+CM_ SG_ 406 RawSig_B5_d000a548 "Internal RAM 0xD000A548";
+CM_ SG_ 406 Byte6_d0009e9a "Staging RAM 0xD0009E9A";
+CM_ SG_ 406 RawSig_B7_d0009e5a "Internal RAM 0xD0009E5A";
+CM_ SG_ 415 RawSig_B0_d0009df2 "Internal RAM 0xD0009DF2";
+CM_ SG_ 415 RawSig_B1_d0009df1 "Internal RAM 0xD0009DF1";
+CM_ SG_ 415 Estimated_torque_of_the_electric "Estimated torque of the electrical engine (from PEB) (Tq_em_est, DID $3044, 1-Hop via 0xD0008986)";
+CM_ SG_ 415 Estimated_torque_of_the_elec_B3 "Estimated torque of the electrical engine (from PEB) (Tq_em_est, DID $3044, 1-Hop via 0xD0008986)";
+CM_ SG_ 415 HV_Network_discharge_request__K "HV Network discharge request (K_PebDischarge_sch_req, DID $3006, 1-Hop via 0xD000AD7D)";
+CM_ SG_ 415 RawSig_B5_d0009df3 "Internal RAM 0xD0009DF3";
+CM_ SG_ 415 Byte6_d0009ea2 "Staging RAM 0xD0009EA2";
+CM_ SG_ 415 DCDC_Load__V_Pct_DCDC_LoadForBCM "DCDC Load (V_Pct_DCDC_LoadForBCM_est, DID $3028, 1-Hop via 0xD0009E66)";
+CM_ SG_ 417 HV_Network_discharge_Feedback__B "HV Network discharge Feedback (B_feedbackdischarge_peb_req, DID $3007, 1-Hop via 0xD0008984)";
+CM_ SG_ 417 HV_Network_discharge_Feedbac_B1 "HV Network discharge Feedback (B_feedbackdischarge_peb_req, DID $3007, 1-Hop via 0xD0008984)";
+CM_ SG_ 417 Electrical_Motor_speed__N_em_mes "Electrical Motor speed (N_em_mes, DID $3045, 1-Hop via 0xD0009DDA)";
+CM_ SG_ 417 Different_states_of_the_stand__K "Different states of the stand_by management stateflow (K_BCBStandbyState_sbc_status, DID $33F0, 1-Hop via 0xD0008968)";
+CM_ SG_ 417 Byte4_d0009eb2 "Staging RAM 0xD0009EB2";
+CM_ SG_ 455 Interlock_JB_cover__K_JunctBox_I "Interlock JB cover (K_JunctBox_Interlock_status, DID $310D, 1-Hop via 0xD0009E2F)";
+CM_ SG_ 455 JB_AC_Interlock_status__K_JB_AC "JB_AC Interlock status (K_JB_AC_Interlock_status, DID $33E8, 1-Hop via 0xD0009E21)";
+CM_ SG_ 455 Charger_Bloc_functionning_state "Charger Bloc functionning state (B_BCBPerformance_status, DID $3102, 1-Hop via 0xD0008980)";
+CM_ SG_ 455 Charger_Bloc_functionning_st_B3 "Charger Bloc functionning state (B_BCBPerformance_status, DID $3102, 1-Hop via 0xD0008980)";
+CM_ SG_ 1058 Byte0_d000a598 "Staging RAM 0xD000A598";
+CM_ SG_ 1058 Byte1_d000a599 "Staging RAM 0xD000A599";
+CM_ SG_ 1058 RawSig_B2_d000a52e "Internal RAM 0xD000A52E";
+CM_ SG_ 1058 14V_voltage_request__V_Volt_14V "14V voltage request (V_Volt_14V_dcdc_req, DID $3023, 1-Hop via 0xD000897E)";
+CM_ SG_ 1058 14V_DCDC_voltage_measure__Volt_1 "14V DCDC voltage measure (Volt_14VSide_dcdc_mes, DID $3024, 1-Hop via 0xD0009DFB)";
+CM_ SG_ 1058 Byte5_d000a59d "Staging RAM 0xD000A59D";
+CM_ SG_ 1058 DCDC_temperature_indicator__Temp "DCDC temperature indicator (Temp_AmbDcdc_PEB_mes, DID $3029, 1-Hop via 0xD0009E4E)";
+CM_ SG_ 1058 RawSig_B7_d000a549 "Internal RAM 0xD000A549";
+CM_ SG_ 1059 Driver_requests_synthesis__K_Sta "Driver requests synthesis (K_State_OutputFAL_status, DID $33C7, 1-Hop via 0xD0009FFA)";
+CM_ SG_ 1059 RawSig_B1_d0009f1b "Internal RAM 0xD0009F1B";
+CM_ SG_ 1059 Byte2_d000a5ea "Staging RAM 0xD000A5EA";
+CM_ SG_ 1059 DID_3020 "DID_3020 (DID_3020, DID $3020, 1-Hop via 0xD000B2C9)";
+CM_ SG_ 1059 RawSig_B4_d0009f34 "Internal RAM 0xD0009F34";
+CM_ SG_ 1059 Travelled_distance_cumulated_by "Travelled distance cumulated by EVC (Dist_AccDistance_int, DID $33E1, 1-Hop via 0xD000A4EF)";
+CM_ SG_ 1059 RawSig_B6_d0009f35 "Internal RAM 0xD0009F35";
+CM_ SG_ 1059 RawSig_B7_d000a51b "Internal RAM 0xD000A51B";
+CM_ SG_ 1060 RawSig_B0_d000a537 "Internal RAM 0xD000A537";
+CM_ SG_ 1060 RawSig_B1_d000a51e "Internal RAM 0xD000A51E";
+CM_ SG_ 1060 Available_discharge_power__P_Ava "Available discharge power (P_AvailDischarge_bhv_est, DID $320A, 1-Hop via 0xD0009E5B)";
+CM_ SG_ 1060 RawSig_B3_d000a50f "Internal RAM 0xD000A50F";
+CM_ SG_ 1060 RawSig_B4_d000a544 "Internal RAM 0xD000A544";
+CM_ SG_ 1060 HV_LBC_current_measure__I_bhv_me "HV LBC current measure (I_bhv_mes, DID $3204, 1-Hop via 0xD0009E61)";
+CM_ SG_ 1060 RawSig_B6_d0009e51 "Internal RAM 0xD0009E51";
+CM_ SG_ 1060 RawSig_B7_d0009df8 "Internal RAM 0xD0009DF8";
+CM_ SG_ 1061 Byte0_d000a588 "Staging RAM 0xD000A588";
+CM_ SG_ 1061 K_StartingMode_BCM_req_input__K "K_StartingMode_BCM_req input validity state (K_MngETS_Startmod_vld, DID $33C1, 2-Hop via 0xD0009E28)";
+CM_ SG_ 1061 RawSig_B2_d000a54a "Internal RAM 0xD000A54A";
+CM_ SG_ 1061 Different_states_of_quick_charge "Different states of quick charge management stateflow (K_BCBQChargeState_sbc_status, DID $33ED, 1-Hop via 0xD0008964)";
+CM_ SG_ 1061 Different_states_of_quick_ch_B4 "Different states of quick charge management stateflow (K_BCBQChargeState_sbc_status, DID $33ED, 1-Hop via 0xD0008964)";
+CM_ SG_ 1061 RawSig_B5_d0008938 "Internal RAM 0xD0008938";
+CM_ SG_ 1061 RawSig_B6_d000893c "Internal RAM 0xD000893C";
+CM_ SG_ 1061 RawSig_B7_d000893c "Internal RAM 0xD000893C";
+CM_ SG_ 1062 Byte0_d000a606 "Staging RAM 0xD000A606";
+CM_ SG_ 1062 Bcb_Activation_failed_Flag_charg "Bcb Activation failed Flag : charge or pre_heating not authorized any more (B_BCBFailed, DID $3388, 2-Hop via 0xD000AEF3)";
+CM_ SG_ 1062 Heat_water_temperature__Temp_Wat "Heat water temperature (Temp_Water_heater_mes, DID $3307, 1-Hop via 0xD0009F9A)";
+CM_ SG_ 1062 Battery_voltage_14v__Vxx_vb "Battery voltage 14v (Vxx_vb, DID $2005, 1-Hop via 0xD0007134)";
+CM_ SG_ 1062 Battery_voltage_14v__Vxx_vb_B4 "Battery voltage 14v (Vxx_vb, DID $2005, 1-Hop via 0xD0007134)";
+CM_ SG_ 1062 Battery_voltage_14v__Vxx_vb_B5 "Battery voltage 14v (Vxx_vb, DID $2005, 1-Hop via 0xD0007134)";
+CM_ SG_ 1062 Byte6_d000a60c "Staging RAM 0xD000A60C";
+CM_ SG_ 1064 RawSig_B0_d000b28a "Internal RAM 0xD000B28A";
+CM_ SG_ 1064 RawSig_B1_d000a556 "Internal RAM 0xD000A556";
+CM_ SG_ 1064 RawSig_B2_d000a527 "Internal RAM 0xD000A527";
+CM_ SG_ 1064 RawSig_B3_d000a557 "Internal RAM 0xD000A557";
+CM_ SG_ 1064 RawSig_B4_d000a511 "Internal RAM 0xD000A511";
+CM_ SG_ 1064 JB_PTC_Interlock_status__K_JB_PT "JB_PTC Interlock status (K_JB_PTC_Interlock_status, DID $33E9, 1-Hop via 0xD0009E29)";
+CM_ SG_ 1064 JB_PTC_Interlock_status__K_J_B6 "JB_PTC Interlock status (K_JB_PTC_Interlock_status, DID $33E9, 1-Hop via 0xD0009E29)";
+CM_ SG_ 1065 Slow_charge_current_request__I_O "Slow charge current request (I_OutChargeSet_bcb, DID $310F, 1-Hop via 0xD0009E00)";
+CM_ SG_ 1065 RawSig_B1_d000a522 "Internal RAM 0xD000A522";
+CM_ SG_ 1065 RawSig_B2_d0008fd8 "Internal RAM 0xD0008FD8";
+CM_ SG_ 1065 RawSig_B3_d000a524 "Internal RAM 0xD000A524";
+CM_ SG_ 1065 RawSig_B4_d000a521 "Internal RAM 0xD000A521";
+CM_ SG_ 1065 RawSig_B5_d000a523 "Internal RAM 0xD000A523";
+CM_ SG_ 1065 RawSig_B6_d000a525 "Internal RAM 0xD000A525";
+CM_ SG_ 1065 RawSig_B7_d000a526 "Internal RAM 0xD000A526";
+CM_ SG_ 1068 Byte0_d000a5c8 "Staging RAM 0xD000A5C8";
+CM_ SG_ 1068 Byte1_d000a5c9 "Staging RAM 0xD000A5C9";
+CM_ SG_ 1068 RawSig_B2_d000a52a "Internal RAM 0xD000A52A";
+CM_ SG_ 1078 RawSig_B0_d0009f29 "Internal RAM 0xD0009F29";
+CM_ SG_ 1078 RawSig_B1_d0005d20 "Internal RAM 0xD0005D20";
+CM_ SG_ 1078 RawSig_B2_d0005d20 "Internal RAM 0xD0005D20";
+CM_ SG_ 1078 RawSig_B3_d0005d20 "Internal RAM 0xD0005D20";
+CM_ SG_ 1093 RawSig_B0_d0009e50 "Internal RAM 0xD0009E50";
+CM_ SG_ 1093 RawSig_B1_d0009dfa "Internal RAM 0xD0009DFA";
+CM_ SG_ 1093 RawSig_B2_d0009e52 "Internal RAM 0xD0009E52";
+CM_ SG_ 1093 RawSig_B3_d0009df9 "Internal RAM 0xD0009DF9";
+CM_ SG_ 1093 RawSig_B4_d000893a "Internal RAM 0xD000893A";
+CM_ SG_ 1093 RawSig_B5_d000893e "Internal RAM 0xD000893E";
+CM_ SG_ 1093 RawSig_B6_d000893e "Internal RAM 0xD000893E";
+CM_ SG_ 1271 Byte0_d000a560 "Staging RAM 0xD000A560";
+CM_ SG_ 1271 BCB_water_temperature__Temp_Wate "BCB water temperature (Temp_Water_bcb_mes, DID $3109, 1-Hop via 0xD0009E65)";
+CM_ SG_ 1271 Byte2_d000a562 "Staging RAM 0xD000A562";
+CM_ SG_ 1271 RawSig_B3_d0008936 "Internal RAM 0xD0008936";
+CM_ SG_ 1271 Byte4_d000a564 "Staging RAM 0xD000A564";
+CM_ SG_ 1271 Earth_plug_connection__B_EarthPl "Earth plug connection (B_EarthPlugConnect_sbc_status, DID $3108, 1-Hop via 0xD0009E6B)";
+CM_ SG_ 1271 RawSig_B6_d000a533 "Internal RAM 0xD000A533";
+CM_ SG_ 1271 RawSig_B7_d0009e55 "Internal RAM 0xD0009E55";
+CM_ SG_ 1625 Measure_of_the_speed_of__Pct_Cab "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 1625 Measure_of_the_speed_of__Pct_B1 "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 1625 Measure_of_the_speed_of__Pct_B2 "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 1625 Byte3_d000a5c7 "Staging RAM 0xD000A5C7";
+
+VAL_ 341 AC_compressor_Interlock_State__K 0 "Unavailable Value" 1 "Open" 2 "Closed" 3 "Sensor Unavailable" ;
+VAL_ 341 K_StartingMode_BCM_req_input__K 0 "BCM absent or confirmed unavailable value for K_StartingMode_BCM_req" 1 "K_StartingMode_BCM_req available and valid" 2 "Invalid value for K_StartingMode_BCM_req" ;
+VAL_ 341 K_StartingMode_BCM_req_input_B5 0 "BCM absent or confirmed unavailable value for K_StartingMode_BCM_req" 1 "K_StartingMode_BCM_req available and valid" 2 "Invalid value for K_StartingMode_BCM_req" ;
+VAL_ 341 LBC_fonctionning_state__K_ECU_bh 0 "Not used" 1 "Slow Charge" 2 "Fast Charge" 3 "Init" 4 "Transitory" 5 "Normal" 7 "Unavailable value" ;
+VAL_ 341 LBC_fonctionning_state__K_EC_B7 0 "Not used" 1 "Slow Charge" 2 "Fast Charge" 3 "Init" 4 "Transitory" 5 "Normal" 7 "Unavailable value" ;
+VAL_ 342 Quick_charge_stop__B_QCStop_ets 0 "Quick Charge Stop Not Requested" 1 "Quick Charge Stop Requested" ;
+VAL_ 342 Interlock_JB_Charge__K_SQCharge 0 "Unvailable Value" 1 "Open" 2 "Closed" 3 "Not used" ;
+VAL_ 342 Verlog_state__K_Verrlog_ets_stat 0 "Unavailable Value" 1 "Vehicle Not Locked" 2 "Vehicle Locked" 3 "Not used" ;
+VAL_ 343 PreHeating_functionning_Authoriz 0 "Not Authorised" 1 "PTC Authorised only" 2 "AC Authorised only" 3 "PTC and AC Authorised" ;
+VAL_ 406 IVLD_of_the_signal_Pct__K_Pct_Us 0 "value invalid" 1 "value valid and available" 2 "Invalid value 1" 3 "Invalid value 2" ;
+VAL_ 415 HV_Network_discharge_request__K 0 "Not used" 1 "Discharge not requested" 2 "Discharge requested" ;
+VAL_ 417 HV_Network_discharge_Feedback__B 0 "Active Discharge Not In Progress" 1 "Active Discharge In Progress" ;
+VAL_ 417 HV_Network_discharge_Feedbac_B1 0 "Active Discharge Not In Progress" 1 "Active Discharge In Progress" ;
+VAL_ 417 Different_states_of_the_stand__K 0 "NoState" 1 "BCB_Standby_StandByRequest" 2 "BCB_Standby_StandByConfirmed" 3 "BCB_Standby_PossibleRestart" ;
+VAL_ 455 Interlock_JB_cover__K_JunctBox_I 0 "Unvailable Value" 1 "Open" 2 "Closed" 3 "Not used" ;
+VAL_ 455 JB_AC_Interlock_status__K_JB_AC 0 "Unavailable Value" 1 "Interlock Open" 2 "Interlock Close" 3 "Not used" ;
+VAL_ 455 Charger_Bloc_functionning_state 0 "Normal Performance" 1 "Derating Activated" ;
+VAL_ 455 Charger_Bloc_functionning_st_B3 0 "Normal Performance" 1 "Derating Activated" ;
+VAL_ 1059 Driver_requests_synthesis__K_Sta 0 "Sleep request" 1 "Wake up request" 2 "Transient state before sleep" 3 "Life on Board request (HV network request)" 4 "Driving request" ;
+VAL_ 1061 K_StartingMode_BCM_req_input__K 0 "BCM absent or confirmed unavailable value for K_StartingMode_BCM_req" 1 "K_StartingMode_BCM_req available and valid" 2 "Invalid value for K_StartingMode_BCM_req" ;
+VAL_ 1061 Different_states_of_quick_charge 0 "NoState" 1 "BCB_QuickCharge_ICId" 2 "BCB_QuickCharge_ICSftL" 3 "BCB_QuickCharge_ICRelClos" 4 "BCB_QuickCharge_ICStrt" 5 "BCB_QuickCharge_InProgress" 6 "BCB_QuickCharge_NominalExit" 7 "BCB_QuickCharge_DysfExit" ;
+VAL_ 1061 Different_states_of_quick_ch_B4 0 "NoState" 1 "BCB_QuickCharge_ICId" 2 "BCB_QuickCharge_ICSftL" 3 "BCB_QuickCharge_ICRelClos" 4 "BCB_QuickCharge_ICStrt" 5 "BCB_QuickCharge_InProgress" 6 "BCB_QuickCharge_NominalExit" 7 "BCB_QuickCharge_DysfExit" ;
+VAL_ 1062 Bcb_Activation_failed_Flag_charg 0 "no failure" 1 "failure" ;
+VAL_ 1064 JB_PTC_Interlock_status__K_JB_PT 0 "Unavailable Value" 1 "Interlock Open" 2 "Interlock Close" 3 "Not used" ;
+VAL_ 1064 JB_PTC_Interlock_status__K_J_B6 0 "Unavailable Value" 1 "Interlock Open" 2 "Interlock Close" 3 "Not used" ;
+VAL_ 1271 Earth_plug_connection__B_EarthPl 0 "No ground plug connection Failure" 1 "Ground Plug Connection Failure" ;

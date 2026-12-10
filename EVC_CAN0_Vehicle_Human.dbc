@@ -1,0 +1,502 @@
+VERSION ""
+NS_ :
+BS_:
+BU_: EVC Vehicle_ECU PEB_Inverter LBC_BMS BCB_Charger
+BO_ 35 EVC_RX_023_CAN0_Veh: 2 Vehicle_ECU
+ SG_ Measure_of_the_speed_of__Pct_Cab : 0|8@1+ (2.0,0.0) [0|0] "%" EVC
+ SG_ Measure_of_the_speed_of__Pct_B1 : 8|8@1+ (2.0,0.0) [0|0] "%" EVC
+
+BO_ 378 EVC_TX_17A_CAN0_Veh: 8 EVC
+ SG_ Byte0_d0009da0 : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte1_d0009da1 : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte2_d0009da2 : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Measure_of_the_speed_of__Pct_Cab : 24|8@1+ (2.0,0.0) [0|0] "%" Vector__XXX
+ SG_ RawSig_B4_d0009dc3 : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B5_d0009dd6 : 40|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B6_d0008920 : 48|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B7_d0008920 : 56|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 382 EVC_TX_17E_CAN0_Veh: 8 EVC
+ SG_ Byte0_d0009da8 : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B1_d0008924 : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B2_d0009dc2 : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B3_d0009dd5 : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B4_d0009dc4 : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Confirmation_of_the_state_of__K : 40|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B6_d0009dd3 : 48|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B7_d0009dd2 : 56|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 390 EVC_TX_186_CAN0_Veh: 7 EVC
+ SG_ RawSig_B0_d000891e : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B1_d000891e : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B2_d0008928 : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte3_d0009db3 : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Measure_of_the_speed_of__Pct_Cab : 32|8@1+ (2.0,0.0) [0|0] "%" Vector__XXX
+ SG_ Byte5_d0009db5 : 40|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Measure_of_the_speed_of__Pct_B6 : 48|8@1+ (2.0,0.0) [0|0] "%" Vector__XXX
+
+BO_ 393 EVC_TX_189_CAN0_Veh: 5 EVC
+ SG_ Byte0_d0009f0c : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte1_d0009f0d : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B2_d0008ab0 : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte3_d0009f0f : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte4_d0009f10 : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 394 EVC_TX_18A_CAN0_Veh: 6 EVC
+ SG_ RawSig_B0_d000892a : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B1_d000ad53 : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Measure_of_the_speed_of__Pct_Cab : 16|8@1+ (2.0,0.0) [0|0] "%" Vector__XXX
+ SG_ DID_2C20 : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte4_d0009dbc : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Brake_pedal_open_active_switch : 40|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 502 EVC_TX_1F6_CAN0_Veh: 8 EVC
+ SG_ CAN_signal_for_the_status__K_Plu : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ 14V_Network_functionning_Authori : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Brake_pedal_close_active_switch : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Memorized_reason_of_Starting_Ref : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B4_d0009dd1 : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B5_d0009dc5 : 40|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B6_d0009dc6 : 48|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B7_d0009dbe : 56|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 509 EVC_TX_1FD_CAN0_Veh: 8 EVC
+ SG_ 14V_DCDC_current_measure__I_14VS : 0|8@1+ (1.0,0.0) [0|0] "A" Vector__XXX
+ SG_ Preheating_requested_by_the_vehi : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B2_d0009f44 : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B3_d0008992 : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B4_d0009f36 : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B5_d0009f17 : 40|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B6_d0009f2b : 48|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte7_d000a5e7 : 56|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 578 EVC_RX_242_CAN0_Veh: 7 Vehicle_ECU
+ SG_ RawSig_B0_d0009f80 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Measure_of_the_speed_of__Pct_Cab : 8|8@1+ (2.0,0.0) [0|0] "%" EVC
+ SG_ RawSig_B2_d00089b6 : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B3_d00089b6 : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B4_d00089b8 : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B5_d00089ba : 40|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B6_d00089ba : 48|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 666 EVC_RX_29A_CAN0_Veh: 6 Vehicle_ECU
+ SG_ Byte0_d000a622 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte1_d000a623 : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte2_d000a624 : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte3_d000a625 : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Measure_of_the_speed_of__Pct_Cab : 32|8@1+ (2.0,0.0) [0|0] "%" EVC
+ SG_ Measure_of_the_speed_of__Pct_B5 : 40|8@1+ (2.0,0.0) [0|0] "%" EVC
+
+BO_ 850 EVC_RX_352_CAN0_Veh: 4 Vehicle_ECU
+ SG_ Byte0_d0009eaa : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte1_d0009eab : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte2_d0009eac : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Measure_of_the_speed_of__Pct_Cab : 24|8@1+ (2.0,0.0) [0|0] "%" EVC
+
+BO_ 860 EVC_RX_35C_CAN0_Veh: 8 Vehicle_ECU
+ SG_ USM_14V_Voltage_measure_from__Vo : 0|8@1+ (0.0625,0.0) [0|0] "V" EVC
+ SG_ RawSig_B1_d000b285 : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B2_d0007120 : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B3_d0007120 : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B4_d0007120 : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Measure_of_the_speed_of__Pct_Cab : 40|8@1+ (2.0,0.0) [0|0] "%" EVC
+ SG_ RawSig_B6_d000a536 : 48|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Measure_of_the_speed_of__Pct_B7 : 56|8@1+ (2.0,0.0) [0|0] "%" EVC
+
+BO_ 1015 EVC_TX_3F7_CAN0_Veh: 2 EVC
+ SG_ Measure_of_the_speed_of__Pct_Cab : 0|8@1+ (2.0,0.0) [0|0] "%" Vector__XXX
+ SG_ RawSig_B1_d000b273 : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 1063 EVC_TX_427_CAN0_Veh: 8 EVC
+ SG_ QuickDrop_lock_2nd_loop_state__B : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte1_d000a5f1 : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte2_d000a5f2 : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Minimum_gasoline_Level_indicator : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B4_d0008996 : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte5_d000a5f5 : 40|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte6_d000a5f6 : 48|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte7_d000a5f7 : 56|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 1066 EVC_RX_42A_CAN0_Veh: 5 Vehicle_ECU
+ SG_ Byte0_d000a5aa : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B1_d0008fe0 : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B2_d000a55b : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ For_L38_vehicule_this_is__B_Care : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B4_d0008fde : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1070 EVC_TX_42E_CAN0_Veh: 8 EVC
+ SG_ Byte0_d0009ef8 : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ JB_PTC_Interlock_status__K_JB_PT : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Caution_flag_state__K_HVBatteryF : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte3_d0009efb : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ LBC_fonctionning_state__K_ECU_bh : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B5_d0009f37 : 40|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte6_d0009efe : 48|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B7_d0009f16 : 56|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 1272 EVC_RX_4F8_CAN0_Veh: 5 Vehicle_ECU
+ SG_ Byte0_d000a628 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ CCSL_State_of_the_reversible : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte2_d000a62a : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ CCSL_State_of_the_reversible_B3 : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ CCSL_State_of_the_reversible_B4 : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1332 EVC_RX_534_CAN0_Veh: 5 Vehicle_ECU
+ SG_ Byte0_d000a5b6 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte1_d000a5b7 : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte2_d000a5b8 : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte3_d000a5b9 : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Measure_of_the_speed_of__Pct_Cab : 32|8@1+ (2.0,0.0) [0|0] "%" EVC
+
+BO_ 1495 EVC_RX_5D7_CAN0_Veh: 7 Vehicle_ECU
+ SG_ Byte0_d0009f50 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte1_d0009f51 : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Measure_of_the_speed_of__Pct_Cab : 16|8@1+ (2.0,0.0) [0|0] "%" EVC
+ SG_ Measure_of_the_speed_of__Pct_B3 : 24|8@1+ (2.0,0.0) [0|0] "%" EVC
+ SG_ Measure_of_the_speed_of__Pct_B4 : 32|8@1+ (2.0,0.0) [0|0] "%" EVC
+ SG_ Byte5_d0009f55 : 40|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B6_d000a631 : 48|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1498 EVC_TX_5DA_CAN0_Veh: 7 EVC
+ SG_ 14V_Battery_SOC__V_K_GageVT_in_m : 0|8@1+ (0.001,0.0) [0|0] "%" Vector__XXX
+ SG_ RawSig_B1_d000a50a : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B2_d000a506 : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B3_d000a50d : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B4_d000a50c : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B5_d0008fce : 40|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B6_d0008fce : 48|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 1518 EVC_RX_5EE_CAN0_Veh: 8 Vehicle_ECU
+ SG_ Byte0_d000a578 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte1_d000a579 : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ BCM_absent_and_vehicle_stopped : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Comfort_mode_disabled_Exit_after : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte4_d000a57c : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte5_d000a57d : 40|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte6_d000a57e : 48|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte7_d000a57f : 56|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1616 EVC_TX_650_CAN0_Veh: 5 EVC
+ SG_ Byte0_d000a600 : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Signal_of_requesting_the_MMI__K : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte2_d000a602 : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Signal_of_requesting_the_MMI_B3 : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte4_d000a604 : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 1618 EVC_TX_652_CAN0_Veh: 8 EVC
+ SG_ RawSig_B0_d0009f2d : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Motor_Alert_MMI_request__K_ETAle : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B2_d0008aac : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Electrical_Machine_functionning : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ 1st_level_insulation_Alert_MMI : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B5_d000899a : 40|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Signal_of_requesting_the_MMI__K : 48|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ AYC_in_regulation__Vbx_ayc_reg : 56|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 1620 EVC_TX_654_CAN0_Veh: 8 EVC
+ SG_ Byte0_d000a5d8 : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte1_d000a5d9 : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B2_d000ad9b : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B3_d0009f32 : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte4_d000a5dc : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte5_d000a5dd : 40|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte6_d000a5de : 48|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B7_d000ad9e : 56|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 1622 EVC_RX_656_CAN0_Veh: 6 Vehicle_ECU
+ SG_ RawSig_B0_d000b292 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte1_d000a5b1 : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B2_d0008fda : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B3_d0008fda : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B4_d0008fdc : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B5_d0008fdc : 40|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1623 EVC_RX_657_CAN0_Veh: 2 Vehicle_ECU
+ SG_ PEB_status_from_CAN_ETS__K_PEB_A : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Charge_Management_status_for_ETS : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1624 EVC_TX_658_CAN0_Veh: 8 EVC
+ SG_ RawSig_B0_d0005d28 : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B1_d0005d28 : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B2_d0005d28 : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B3_d0005d28 : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ HV_LBC_current_measure__I_bhv_me : 32|8@1+ (0.25,-8191.875) [0|0] "A" Vector__XXX
+ SG_ Byte5_d000a5fd : 40|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B6_d0009f2f : 48|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B7_d0009f30 : 56|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 1642 EVC_TX_66A_CAN0_Veh: 6 EVC
+ SG_ CCSL_Steering_wheel_push_buttons : 0|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ CCSL_Steering_wheel_push_but_B1 : 8|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Measure_of_the_speed_of__Pct_Cab : 16|8@1+ (2.0,0.0) [0|0] "%" Vector__XXX
+ SG_ RawSig_B3_d000a509 : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B4_d000a50e : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ RawSig_B5_d000a508 : 40|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+BO_ 1676 EVC_RX_68C_CAN0_Veh: 8 Vehicle_ECU
+ SG_ RawSig_B0_d000b291 : 0|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte1_d000a591 : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B2_d0008fe8 : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B3_d0008fe8 : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte4_d000a594 : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte5_d000a595 : 40|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B6_d0008fd0 : 48|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ RawSig_B7_d0008fd0 : 56|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1784 EVC_RX_6F8_CAN0_Veh: 3 Vehicle_ECU
+ SG_ Measure_of_the_speed_of__Pct_Cab : 0|8@1+ (2.0,0.0) [0|0] "%" EVC
+ SG_ Byte1_d000a5cd : 8|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ DID_3300 : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1794 EVC_RX_702_CAN0_Veh: 8 Vehicle_ECU
+ SG_ Measure_of_the_speed_of__Pct_Cab : 0|8@1+ (2.0,0.0) [0|0] "%" EVC
+ SG_ Measure_of_the_speed_of__Pct_B1 : 8|8@1+ (2.0,0.0) [0|0] "%" EVC
+ SG_ Byte2_d000abca : 16|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte3_d000abcb : 24|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte4_d000abcc : 32|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte5_d000abcd : 40|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte6_d000abce : 48|8@1+ (1.0,0.0) [0|0] "" EVC
+ SG_ Byte7_d000abcf : 56|8@1+ (1.0,0.0) [0|0] "" EVC
+
+BO_ 1826 EVC_TX_722_CAN0_Veh: 8 EVC
+ SG_ Measure_of_the_speed_of__Pct_Cab : 0|8@1+ (2.0,0.0) [0|0] "%" Vector__XXX
+ SG_ Measure_of_the_speed_of__Pct_B1 : 8|8@1+ (2.0,0.0) [0|0] "%" Vector__XXX
+ SG_ Byte2_d000abd2 : 16|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte3_d000abd3 : 24|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte4_d000abd4 : 32|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte5_d000abd5 : 40|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte6_d000abd6 : 48|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+ SG_ Byte7_d000abd7 : 56|8@1+ (1.0,0.0) [0|0] "" Vector__XXX
+
+CM_ SG_ 35 Measure_of_the_speed_of__Pct_Cab "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 35 Measure_of_the_speed_of__Pct_B1 "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 378 Byte0_d0009da0 "Staging RAM 0xD0009DA0";
+CM_ SG_ 378 Byte1_d0009da1 "Staging RAM 0xD0009DA1";
+CM_ SG_ 378 Byte2_d0009da2 "Staging RAM 0xD0009DA2";
+CM_ SG_ 378 Measure_of_the_speed_of__Pct_Cab "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 378 RawSig_B4_d0009dc3 "Internal RAM 0xD0009DC3";
+CM_ SG_ 378 RawSig_B5_d0009dd6 "Internal RAM 0xD0009DD6";
+CM_ SG_ 378 RawSig_B6_d0008920 "Internal RAM 0xD0008920";
+CM_ SG_ 378 RawSig_B7_d0008920 "Internal RAM 0xD0008920";
+CM_ SG_ 382 Byte0_d0009da8 "Staging RAM 0xD0009DA8";
+CM_ SG_ 382 RawSig_B1_d0008924 "Internal RAM 0xD0008924";
+CM_ SG_ 382 RawSig_B2_d0009dc2 "Internal RAM 0xD0009DC2";
+CM_ SG_ 382 RawSig_B3_d0009dd5 "Internal RAM 0xD0009DD5";
+CM_ SG_ 382 RawSig_B4_d0009dc4 "Internal RAM 0xD0009DC4";
+CM_ SG_ 382 Confirmation_of_the_state_of__K "Confirmation of the state of the battery from ManageHVBattery (K_BHVStateConfirmed_status, DID $33B8, 1-Hop via 0xD0009FCD)";
+CM_ SG_ 382 RawSig_B6_d0009dd3 "Internal RAM 0xD0009DD3";
+CM_ SG_ 382 RawSig_B7_d0009dd2 "Internal RAM 0xD0009DD2";
+CM_ SG_ 390 RawSig_B0_d000891e "Internal RAM 0xD000891E";
+CM_ SG_ 390 RawSig_B1_d000891e "Internal RAM 0xD000891E";
+CM_ SG_ 390 RawSig_B2_d0008928 "Internal RAM 0xD0008928";
+CM_ SG_ 390 Byte3_d0009db3 "Staging RAM 0xD0009DB3";
+CM_ SG_ 390 Measure_of_the_speed_of__Pct_Cab "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 390 Byte5_d0009db5 "Staging RAM 0xD0009DB5";
+CM_ SG_ 390 Measure_of_the_speed_of__Pct_B6 "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 393 Byte0_d0009f0c "Staging RAM 0xD0009F0C";
+CM_ SG_ 393 Byte1_d0009f0d "Staging RAM 0xD0009F0D";
+CM_ SG_ 393 RawSig_B2_d0008ab0 "Internal RAM 0xD0008AB0";
+CM_ SG_ 393 Byte3_d0009f0f "Staging RAM 0xD0009F0F";
+CM_ SG_ 393 Byte4_d0009f10 "Staging RAM 0xD0009F10";
+CM_ SG_ 394 RawSig_B0_d000892a "Internal RAM 0xD000892A";
+CM_ SG_ 394 RawSig_B1_d000ad53 "Internal RAM 0xD000AD53";
+CM_ SG_ 394 Measure_of_the_speed_of__Pct_Cab "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 394 DID_2C20 "DID_2C20 (DID_2C20, DID $2C20, 1-Hop via 0xD000ADE7)";
+CM_ SG_ 394 Byte4_d0009dbc "Staging RAM 0xD0009DBC";
+CM_ SG_ 394 Brake_pedal_open_active_switch "Brake pedal _ open active switch state (Vsx_brk_pdl_open, DID $2026, 2-Hop via 0xD00089E4)";
+CM_ SG_ 502 CAN_signal_for_the_status__K_Plu "CAN signal for the status of the plugs connection (K_PlugConnected_bcb_status, DID $33EA, 1-Hop via 0xD000A681)";
+CM_ SG_ 502 14V_Network_functionning_Authori "14V Network functionning Authorization (B_MngETS_DCDC_Act, DID $332D, 2-Hop via 0xD000AEF8)";
+CM_ SG_ 502 Brake_pedal_close_active_switch "Brake pedal _ close active switch state (Vsx_brk_pdl_clos, DID $2025, 1-Hop via 0xD000553B)";
+CM_ SG_ 502 Memorized_reason_of_Starting_Ref "Memorized reason of Starting Refuse for Start Refuse History elaboration.4 (K_ReasonStartRefuse_status, DID $3375, 1-Hop via 0xD0008F3C)";
+CM_ SG_ 502 RawSig_B4_d0009dd1 "Internal RAM 0xD0009DD1";
+CM_ SG_ 502 RawSig_B5_d0009dc5 "Internal RAM 0xD0009DC5";
+CM_ SG_ 502 RawSig_B6_d0009dc6 "Internal RAM 0xD0009DC6";
+CM_ SG_ 502 RawSig_B7_d0009dbe "Internal RAM 0xD0009DBE";
+CM_ SG_ 509 14V_DCDC_current_measure__I_14VS "14V DCDC current measure (I_14VSide_dcdc_mes, DID $3025, 1-Hop via 0xD000A659)";
+CM_ SG_ 509 Preheating_requested_by_the_vehi "Preheating requested by the vehicle, signal coming from CAN, not checked : Boolean maintained value for RH1 Event for RH2 (3 states) (K_PreHeatSelect_veh_req, DID $33C4, 1-Hop via 0xD0009FF9)";
+CM_ SG_ 509 RawSig_B2_d0009f44 "Internal RAM 0xD0009F44";
+CM_ SG_ 509 RawSig_B3_d0008992 "Internal RAM 0xD0008992";
+CM_ SG_ 509 RawSig_B4_d0009f36 "Internal RAM 0xD0009F36";
+CM_ SG_ 509 RawSig_B5_d0009f17 "Internal RAM 0xD0009F17";
+CM_ SG_ 509 RawSig_B6_d0009f2b "Internal RAM 0xD0009F2B";
+CM_ SG_ 509 Byte7_d000a5e7 "Staging RAM 0xD000A5E7";
+CM_ SG_ 578 RawSig_B0_d0009f80 "Internal RAM 0xD0009F80";
+CM_ SG_ 578 Measure_of_the_speed_of__Pct_Cab "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 578 RawSig_B2_d00089b6 "Internal RAM 0xD00089B6";
+CM_ SG_ 578 RawSig_B3_d00089b6 "Internal RAM 0xD00089B6";
+CM_ SG_ 578 RawSig_B4_d00089b8 "Internal RAM 0xD00089B8";
+CM_ SG_ 578 RawSig_B5_d00089ba "Internal RAM 0xD00089BA";
+CM_ SG_ 578 RawSig_B6_d00089ba "Internal RAM 0xD00089BA";
+CM_ SG_ 666 Byte0_d000a622 "Staging RAM 0xD000A622";
+CM_ SG_ 666 Byte1_d000a623 "Staging RAM 0xD000A623";
+CM_ SG_ 666 Byte2_d000a624 "Staging RAM 0xD000A624";
+CM_ SG_ 666 Byte3_d000a625 "Staging RAM 0xD000A625";
+CM_ SG_ 666 Measure_of_the_speed_of__Pct_Cab "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 666 Measure_of_the_speed_of__Pct_B5 "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 850 Byte0_d0009eaa "Staging RAM 0xD0009EAA";
+CM_ SG_ 850 Byte1_d0009eab "Staging RAM 0xD0009EAB";
+CM_ SG_ 850 Byte2_d0009eac "Staging RAM 0xD0009EAC";
+CM_ SG_ 850 Measure_of_the_speed_of__Pct_Cab "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 860 USM_14V_Voltage_measure_from__Vo "USM 14V Voltage measure (from CAN) (Volt_BatteryUSM_mes, DID $3301, 2-Hop via 0xD000AD7C)";
+CM_ SG_ 860 RawSig_B1_d000b285 "Internal RAM 0xD000B285";
+CM_ SG_ 860 RawSig_B2_d0007120 "Internal RAM 0xD0007120";
+CM_ SG_ 860 RawSig_B3_d0007120 "Internal RAM 0xD0007120";
+CM_ SG_ 860 RawSig_B4_d0007120 "Internal RAM 0xD0007120";
+CM_ SG_ 860 Measure_of_the_speed_of__Pct_Cab "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 860 RawSig_B6_d000a536 "Internal RAM 0xD000A536";
+CM_ SG_ 860 Measure_of_the_speed_of__Pct_B7 "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 1015 Measure_of_the_speed_of__Pct_Cab "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 1015 RawSig_B1_d000b273 "Internal RAM 0xD000B273";
+CM_ SG_ 1063 QuickDrop_lock_2nd_loop_state__B "QuickDrop lock 2nd loop state (B_BatteryLock2_status, DID $3316, 2-Hop via 0xD000A6AE)";
+CM_ SG_ 1063 Byte1_d000a5f1 "Staging RAM 0xD000A5F1";
+CM_ SG_ 1063 Byte2_d000a5f2 "Staging RAM 0xD000A5F2";
+CM_ SG_ 1063 Minimum_gasoline_Level_indicator "Minimum gasoline Level indicator in the tank supplying the heater (B_MinLvl_GasolineHeater_mes, DID $33AA, 1-Hop via 0xD000A03A)";
+CM_ SG_ 1063 RawSig_B4_d0008996 "Internal RAM 0xD0008996";
+CM_ SG_ 1063 Byte5_d000a5f5 "Staging RAM 0xD000A5F5";
+CM_ SG_ 1063 Byte6_d000a5f6 "Staging RAM 0xD000A5F6";
+CM_ SG_ 1063 Byte7_d000a5f7 "Staging RAM 0xD000A5F7";
+CM_ SG_ 1066 Byte0_d000a5aa "Staging RAM 0xD000A5AA";
+CM_ SG_ 1066 RawSig_B1_d0008fe0 "Internal RAM 0xD0008FE0";
+CM_ SG_ 1066 RawSig_B2_d000a55b "Internal RAM 0xD000A55B";
+CM_ SG_ 1066 For_L38_vehicule_this_is__B_Care "For L38 vehicule, this is the demand from the CAREG to start a PreHeating. (B_CaregPreCondDemand_AC_req, DID $33A3, 1-Hop via 0xD0009E60)";
+CM_ SG_ 1066 RawSig_B4_d0008fde "Internal RAM 0xD0008FDE";
+CM_ SG_ 1070 Byte0_d0009ef8 "Staging RAM 0xD0009EF8";
+CM_ SG_ 1070 JB_PTC_Interlock_status__K_JB_PT "JB_PTC Interlock status (K_JB_PTC_Interlock_status, DID $33E9, 2-Hop via 0xD0009E29)";
+CM_ SG_ 1070 Caution_flag_state__K_HVBatteryF "Caution flag state (K_HVBatteryFailure_ets_status, DID $3208, 2-Hop via 0xD0009E15)";
+CM_ SG_ 1070 Byte3_d0009efb "Staging RAM 0xD0009EFB";
+CM_ SG_ 1070 LBC_fonctionning_state__K_ECU_bh "LBC fonctionning state (K_ECU_bhv_status, DID $3202, 2-Hop via 0xD0008982)";
+CM_ SG_ 1070 RawSig_B5_d0009f37 "Internal RAM 0xD0009F37";
+CM_ SG_ 1070 Byte6_d0009efe "Staging RAM 0xD0009EFE";
+CM_ SG_ 1070 RawSig_B7_d0009f16 "Internal RAM 0xD0009F16";
+CM_ SG_ 1272 Byte0_d000a628 "Staging RAM 0xD000A628";
+CM_ SG_ 1272 CCSL_State_of_the_reversible "CCSL - State of the reversible failures not due to CC which cause CC failure.7 (, DID $204F, 1-Hop via 0xD0009F48)";
+CM_ SG_ 1272 Byte2_d000a62a "Staging RAM 0xD000A62A";
+CM_ SG_ 1272 CCSL_State_of_the_reversible_B3 "CCSL - State of the reversible failures not due to CC which cause CC failure.7 (, DID $204F, 1-Hop via 0xD0009F48)";
+CM_ SG_ 1272 CCSL_State_of_the_reversible_B4 "CCSL - State of the reversible failures not due to CC which cause CC failure.7 (, DID $204F, 1-Hop via 0xD0009F48)";
+CM_ SG_ 1332 Byte0_d000a5b6 "Staging RAM 0xD000A5B6";
+CM_ SG_ 1332 Byte1_d000a5b7 "Staging RAM 0xD000A5B7";
+CM_ SG_ 1332 Byte2_d000a5b8 "Staging RAM 0xD000A5B8";
+CM_ SG_ 1332 Byte3_d000a5b9 "Staging RAM 0xD000A5B9";
+CM_ SG_ 1332 Measure_of_the_speed_of__Pct_Cab "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 1495 Byte0_d0009f50 "Staging RAM 0xD0009F50";
+CM_ SG_ 1495 Byte1_d0009f51 "Staging RAM 0xD0009F51";
+CM_ SG_ 1495 Measure_of_the_speed_of__Pct_Cab "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 1495 Measure_of_the_speed_of__Pct_B3 "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 1495 Measure_of_the_speed_of__Pct_B4 "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 1495 Byte5_d0009f55 "Staging RAM 0xD0009F55";
+CM_ SG_ 1495 RawSig_B6_d000a631 "Internal RAM 0xD000A631";
+CM_ SG_ 1498 14V_Battery_SOC__V_K_GageVT_in_m "14V Battery SOC (V_K_GageVT_in_mem, DID $3303, 1-Hop via 0xD000A496)";
+CM_ SG_ 1498 RawSig_B1_d000a50a "Internal RAM 0xD000A50A";
+CM_ SG_ 1498 RawSig_B2_d000a506 "Internal RAM 0xD000A506";
+CM_ SG_ 1498 RawSig_B3_d000a50d "Internal RAM 0xD000A50D";
+CM_ SG_ 1498 RawSig_B4_d000a50c "Internal RAM 0xD000A50C";
+CM_ SG_ 1498 RawSig_B5_d0008fce "Internal RAM 0xD0008FCE";
+CM_ SG_ 1498 RawSig_B6_d0008fce "Internal RAM 0xD0008FCE";
+CM_ SG_ 1518 Byte0_d000a578 "Staging RAM 0xD000A578";
+CM_ SG_ 1518 Byte1_d000a579 "Staging RAM 0xD000A579";
+CM_ SG_ 1518 BCM_absent_and_vehicle_stopped "BCM absent and vehicle stopped flag : driving interruptiion (BCMAbsentDriving_NotAllowed, DID $33A1, 1-Hop via 0xD000AD56)";
+CM_ SG_ 1518 Comfort_mode_disabled_Exit_after "Comfort mode disabled : _ Exit after no activity _ HV relays do not connect (B_ComfortModeNotAllowed, DID $338D, 1-Hop via 0xD000AD65)";
+CM_ SG_ 1518 Byte4_d000a57c "Staging RAM 0xD000A57C";
+CM_ SG_ 1518 Byte5_d000a57d "Staging RAM 0xD000A57D";
+CM_ SG_ 1518 Byte6_d000a57e "Staging RAM 0xD000A57E";
+CM_ SG_ 1518 Byte7_d000a57f "Staging RAM 0xD000A57F";
+CM_ SG_ 1616 Byte0_d000a600 "Staging RAM 0xD000A600";
+CM_ SG_ 1616 Signal_of_requesting_the_MMI__K "Signal of requesting the MMI QuickDropLockFailureDisplay (K_AlertQuickDropFail_req, DID $340C, 1-Hop via 0xD0005AB1)";
+CM_ SG_ 1616 Byte2_d000a602 "Staging RAM 0xD000A602";
+CM_ SG_ 1616 Signal_of_requesting_the_MMI_B3 "Signal of requesting the MMI EBAAlertLevel1 (brake failure with SERV) (K_AlerteFrein1_req, DID $3409, 1-Hop via 0xD0005AB5)";
+CM_ SG_ 1616 Byte4_d000a604 "Staging RAM 0xD000A604";
+CM_ SG_ 1618 RawSig_B0_d0009f2d "Internal RAM 0xD0009F2D";
+CM_ SG_ 1618 Motor_Alert_MMI_request__K_ETAle "Motor Alert MMI request (K_ETAlertMotorDefault_status, DID $3338, 1-Hop via 0xD000A656)";
+CM_ SG_ 1618 RawSig_B2_d0008aac "Internal RAM 0xD0008AAC";
+CM_ SG_ 1618 Electrical_Machine_functionning "Electrical Machine functionning Authorization (K_MngETS_PEB_Act, DID $3332, 1-Hop via 0xD0005AB2)";
+CM_ SG_ 1618 1st_level_insulation_Alert_MMI "1st level insulation Alert MMI request (K_ETAlertIsolationLevel1_status, DID $3335, 1-Hop via 0xD0005AB3)";
+CM_ SG_ 1618 RawSig_B5_d000899a "Internal RAM 0xD000899A";
+CM_ SG_ 1618 Signal_of_requesting_the_MMI__K "Signal of requesting the MMI QuickDropUnlockedDisplay (K_AlertQuickDropUnlocked_req, DID $340D, 1-Hop via 0xD0005AB6)";
+CM_ SG_ 1618 AYC_in_regulation__Vbx_ayc_reg "AYC in regulation (Vbx_ayc_reg, DID $2232, 1-Hop via 0xD0005ADF)";
+CM_ SG_ 1620 Byte0_d000a5d8 "Staging RAM 0xD000A5D8";
+CM_ SG_ 1620 Byte1_d000a5d9 "Staging RAM 0xD000A5D9";
+CM_ SG_ 1620 RawSig_B2_d000ad9b "Internal RAM 0xD000AD9B";
+CM_ SG_ 1620 RawSig_B3_d0009f32 "Internal RAM 0xD0009F32";
+CM_ SG_ 1620 Byte4_d000a5dc "Staging RAM 0xD000A5DC";
+CM_ SG_ 1620 Byte5_d000a5dd "Staging RAM 0xD000A5DD";
+CM_ SG_ 1620 Byte6_d000a5de "Staging RAM 0xD000A5DE";
+CM_ SG_ 1620 RawSig_B7_d000ad9e "Internal RAM 0xD000AD9E";
+CM_ SG_ 1622 RawSig_B0_d000b292 "Internal RAM 0xD000B292";
+CM_ SG_ 1622 Byte1_d000a5b1 "Staging RAM 0xD000A5B1";
+CM_ SG_ 1622 RawSig_B2_d0008fda "Internal RAM 0xD0008FDA";
+CM_ SG_ 1622 RawSig_B3_d0008fda "Internal RAM 0xD0008FDA";
+CM_ SG_ 1622 RawSig_B4_d0008fdc "Internal RAM 0xD0008FDC";
+CM_ SG_ 1622 RawSig_B5_d0008fdc "Internal RAM 0xD0008FDC";
+CM_ SG_ 1623 PEB_status_from_CAN_ETS__K_PEB_A "PEB status from CAN ETS (K_PEB_Act_status, DID $33C3, 1-Hop via 0xD0009E2A)";
+CM_ SG_ 1623 Charge_Management_status_for_ETS "Charge Management status for ETS (K_BCBMode_status, DID $33B6, 1-Hop via 0xD0009E06)";
+CM_ SG_ 1624 RawSig_B0_d0005d28 "Internal RAM 0xD0005D28";
+CM_ SG_ 1624 RawSig_B1_d0005d28 "Internal RAM 0xD0005D28";
+CM_ SG_ 1624 RawSig_B2_d0005d28 "Internal RAM 0xD0005D28";
+CM_ SG_ 1624 RawSig_B3_d0005d28 "Internal RAM 0xD0005D28";
+CM_ SG_ 1624 HV_LBC_current_measure__I_bhv_me "HV LBC current measure (I_bhv_mes, DID $3204, 1-Hop via 0xD0009E61)";
+CM_ SG_ 1624 Byte5_d000a5fd "Staging RAM 0xD000A5FD";
+CM_ SG_ 1624 RawSig_B6_d0009f2f "Internal RAM 0xD0009F2F";
+CM_ SG_ 1624 RawSig_B7_d0009f30 "Internal RAM 0xD0009F30";
+CM_ SG_ 1642 CCSL_Steering_wheel_push_buttons "CCSL _ Steering wheel push buttons state (Vxx_cru_sl_whl_cmd_raw, DID $204B, 1-Hop via 0xD000A327)";
+CM_ SG_ 1642 CCSL_Steering_wheel_push_but_B1 "CCSL _ Steering wheel push buttons state (Vxx_cru_sl_whl_cmd_raw, DID $204B, 1-Hop via 0xD000A327)";
+CM_ SG_ 1642 Measure_of_the_speed_of__Pct_Cab "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 1642 RawSig_B3_d000a509 "Internal RAM 0xD000A509";
+CM_ SG_ 1642 RawSig_B4_d000a50e "Internal RAM 0xD000A50E";
+CM_ SG_ 1642 RawSig_B5_d000a508 "Internal RAM 0xD000A508";
+CM_ SG_ 1676 RawSig_B0_d000b291 "Internal RAM 0xD000B291";
+CM_ SG_ 1676 Byte1_d000a591 "Staging RAM 0xD000A591";
+CM_ SG_ 1676 RawSig_B2_d0008fe8 "Internal RAM 0xD0008FE8";
+CM_ SG_ 1676 RawSig_B3_d0008fe8 "Internal RAM 0xD0008FE8";
+CM_ SG_ 1676 Byte4_d000a594 "Staging RAM 0xD000A594";
+CM_ SG_ 1676 Byte5_d000a595 "Staging RAM 0xD000A595";
+CM_ SG_ 1676 RawSig_B6_d0008fd0 "Internal RAM 0xD0008FD0";
+CM_ SG_ 1676 RawSig_B7_d0008fd0 "Internal RAM 0xD0008FD0";
+CM_ SG_ 1784 Measure_of_the_speed_of__Pct_Cab "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 1784 Byte1_d000a5cd "Staging RAM 0xD000A5CD";
+CM_ SG_ 1784 DID_3300 "DID_3300 (DID_3300, DID $3300, 1-Hop via 0xD0009E6F)";
+CM_ SG_ 1794 Measure_of_the_speed_of__Pct_Cab "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 1794 Measure_of_the_speed_of__Pct_B1 "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 1794 Byte2_d000abca "Staging RAM 0xD000ABCA";
+CM_ SG_ 1794 Byte3_d000abcb "Staging RAM 0xD000ABCB";
+CM_ SG_ 1794 Byte4_d000abcc "Staging RAM 0xD000ABCC";
+CM_ SG_ 1794 Byte5_d000abcd "Staging RAM 0xD000ABCD";
+CM_ SG_ 1794 Byte6_d000abce "Staging RAM 0xD000ABCE";
+CM_ SG_ 1794 Byte7_d000abcf "Staging RAM 0xD000ABCF";
+CM_ SG_ 1826 Measure_of_the_speed_of__Pct_Cab "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 1826 Measure_of_the_speed_of__Pct_B1 "Measure of the speed of the cabin blower (Pct_CabinFANSpeed_veh_mes, DID $33A4, 2-Hop via 0xD000A021)";
+CM_ SG_ 1826 Byte2_d000abd2 "Staging RAM 0xD000ABD2";
+CM_ SG_ 1826 Byte3_d000abd3 "Staging RAM 0xD000ABD3";
+CM_ SG_ 1826 Byte4_d000abd4 "Staging RAM 0xD000ABD4";
+CM_ SG_ 1826 Byte5_d000abd5 "Staging RAM 0xD000ABD5";
+CM_ SG_ 1826 Byte6_d000abd6 "Staging RAM 0xD000ABD6";
+CM_ SG_ 1826 Byte7_d000abd7 "Staging RAM 0xD000ABD7";
+
+VAL_ 382 Confirmation_of_the_state_of__K 0 "NoState_Confirmed" 1 "SlowCharge_Confirmed" 2 "QuickCharge_Confirmed" 3 "Driving_Confirmed" ;
+VAL_ 394 Brake_pedal_open_active_switch 0 "reserved" 1 "not pressed" 2 "pressed" ;
+VAL_ 502 CAN_signal_for_the_status__K_Plu 0 "No plug connected" 2 "Plug connected, no button pressed" 4 "1 Plug connected, button pressed" 6 "2 Plugs connected" 7 "Unavaliable Value" ;
+VAL_ 502 14V_Network_functionning_Authori 0 "Not Autorized" 1 "Autorized" ;
+VAL_ 502 Brake_pedal_close_active_switch 0 "reserved" 1 "not pressed" 2 "pressed" ;
+VAL_ 502 Memorized_reason_of_Starting_Ref 0 "C_Driving_No_Refuse" 1 "C_Driving_Refuse_Plug" 2 "C_Driving_Refuse_Verrloglocked" 3 "C_Driving_Refuse_PRND_notN" 4 "C_Driving_Refuse_PRND_notP" 5 "C_Driving_Refuse_Batterylock" 6 "C_Driving_Refuse_Engine" ;
+VAL_ 509 Preheating_requested_by_the_vehi 0 "no preheating requested" 1 "preheating requested" ;
+VAL_ 1063 QuickDrop_lock_2nd_loop_state__B 0 "au moins 1 verrou ouvert" 1 "2 verrous ferm°s" ;
+VAL_ 1063 Minimum_gasoline_Level_indicator 0 "minimum level not reached" 1 "minimum level reached" ;
+VAL_ 1066 For_L38_vehicule_this_is__B_Care 0 "no PreHeat demand from CAREG" 1 "PreHeat demand from CAREG" ;
+VAL_ 1070 JB_PTC_Interlock_status__K_JB_PT 0 "Unavailable Value" 1 "Interlock Open" 2 "Interlock Close" 3 "Not used" ;
+VAL_ 1070 Caution_flag_state__K_HVBatteryF 0 "C_HVBatteryNoDefault" 1 "C_HVBatteryLevel1Default" 2 "C_HVBatteryLevel2Default" 3 "C_HVBatteryDriving30sDefault" ;
+VAL_ 1070 LBC_fonctionning_state__K_ECU_bh 0 "Not used" 1 "Slow Charge" 2 "Fast Charge" 3 "Init" 4 "Transitory" 5 "Normal" 7 "Unavailable value" ;
+VAL_ 1272 CCSL_State_of_the_reversible 0 "No CC engine inhibition" 1 "CC engine inhibition" ;
+VAL_ 1272 CCSL_State_of_the_reversible_B3 0 "No CC engine inhibition" 1 "CC engine inhibition" ;
+VAL_ 1272 CCSL_State_of_the_reversible_B4 0 "No CC engine inhibition" 1 "CC engine inhibition" ;
+VAL_ 1518 BCM_absent_and_vehicle_stopped 0 "Not Autorized" 1 "Autorized" ;
+VAL_ 1518 Comfort_mode_disabled_Exit_after 0 "Allowed" 1 "Not Allowed" ;
+VAL_ 1616 Signal_of_requesting_the_MMI__K 0 "Not used" 1 "alert off" 2 "alert on" 3 "not used" ;
+VAL_ 1616 Signal_of_requesting_the_MMI_B3 0 "Not used" 1 "alert off" 2 "alert on" 3 "not used" ;
+VAL_ 1618 Motor_Alert_MMI_request__K_ETAle 0 "Unavailable value" 1 "No ET Alert Motor Default Requested" 2 "ET Alert Motor Default Requested" 3 "Not used" ;
+VAL_ 1618 Electrical_Machine_functionning 0 "Not used" 1 "Inverter Off" 2 "Inverter On" ;
+VAL_ 1618 1st_level_insulation_Alert_MMI 0 "Unavailable" 1 "No ET Alert Isolation Level 1 Requested" 2 "ET Alert Isolation Level 1 Requested" 3 "not used" ;
+VAL_ 1618 Signal_of_requesting_the_MMI__K 0 "Not used" 1 "alert off" 2 "alert on" 3 "not used" ;
+VAL_ 1618 AYC_in_regulation__Vbx_ayc_reg 0 "No activated" 1 "Activated" ;
+VAL_ 1623 PEB_status_from_CAN_ETS__K_PEB_A 0 "Starting up or power off" 2 "stand-by" 4 "power on" 7 "invalid" ;
+VAL_ 1623 Charge_Management_status_for_ETS 0 "NoActiveMode" 1 "SlowCharge" 2 "ZAMode" 3 "QuickCharge" ;
+VAL_ 1642 CCSL_Steering_wheel_push_buttons 0 "unpressed" 1 "invalid voltage" 2 "open circuit" 3 "suspend button pressed" 4 "set - button pressed" 5 "set + button pressed" 6 "resume button pressed" ;
+VAL_ 1642 CCSL_Steering_wheel_push_but_B1 0 "unpressed" 1 "invalid voltage" 2 "open circuit" 3 "suspend button pressed" 4 "set - button pressed" 5 "set + button pressed" 6 "resume button pressed" ;

@@ -1,0 +1,208 @@
+VERSION ""
+NS_ :
+BS_:
+BU_: EVC Vehicle_ECU PEB_Inverter LBC_BMS BCB_Charger
+BO_ 35 EVC_RX_0x023_CAN0_Veh: 2 Vehicle_ECU
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" EVC
+ SG_ DAT_B1 : 8|8@1+ (1,0) [0|255] "" EVC
+
+BO_ 378 EVC_TX_0x17A_CAN0_Veh: 8 EVC
+ SG_ Data_Byte0_d0009da0 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte1_d0009da1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte2_d0009da2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 382 EVC_TX_0x17E_CAN0_Veh: 8 EVC
+ SG_ Data_Byte0_d0009da8 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 390 EVC_TX_0x186_CAN0_Veh: 7 EVC
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte3_d0009db3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte5_d0009db5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 393 EVC_TX_0x189_CAN0_Veh: 5 EVC
+ SG_ Data_Byte0_d0009f0c : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte1_d0009f0d : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte3_d0009f0f : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte4_d0009f10 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 394 EVC_TX_0x18A_CAN0_Veh: 6 EVC
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte4_d0009dbc : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 502 EVC_TX_0x1F6_CAN0_Veh: 8 EVC
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 509 EVC_TX_0x1FD_CAN0_Veh: 8 EVC
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte7_d000a5e7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 578 EVC_RX_0x242_CAN0_Veh: 1 Vehicle_ECU
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" EVC
+
+BO_ 666 EVC_RX_0x29A_CAN0_Veh: 1 Vehicle_ECU
+ SG_ Data_Byte0_d000a622 : 0|8@1+ (1,0) [0|255] "" EVC
+
+BO_ 850 EVC_RX_0x352_CAN0_Veh: 1 Vehicle_ECU
+ SG_ Data_Byte0_d0009eaa : 0|8@1+ (1,0) [0|255] "" EVC
+
+BO_ 860 EVC_RX_0x35C_CAN0_Veh: 1 Vehicle_ECU
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" EVC
+
+BO_ 1015 EVC_TX_0x3F7_CAN0_Veh: 2 EVC
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1063 EVC_TX_0x427_CAN0_Veh: 8 EVC
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte1_d000a5f1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte2_d000a5f2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte5_d000a5f5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte6_d000a5f6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte7_d000a5f7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1066 EVC_RX_0x42A_CAN0_Veh: 1 Vehicle_ECU
+ SG_ Data_Byte0_d000a5aa : 0|8@1+ (1,0) [0|255] "" EVC
+
+BO_ 1070 EVC_TX_0x42E_CAN0_Veh: 8 EVC
+ SG_ Data_Byte0_d0009ef8 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte3_d0009efb : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte6_d0009efe : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1272 EVC_RX_0x4F8_CAN0_Veh: 1 Vehicle_ECU
+ SG_ Data_Byte0_d000a628 : 0|8@1+ (1,0) [0|255] "" EVC
+
+BO_ 1332 EVC_RX_0x534_CAN0_Veh: 1 Vehicle_ECU
+ SG_ Data_Byte0_d000a5b6 : 0|8@1+ (1,0) [0|255] "" EVC
+
+BO_ 1495 EVC_RX_0x5D7_CAN0_Veh: 1 Vehicle_ECU
+ SG_ Data_Byte0_d0009f50 : 0|8@1+ (1,0) [0|255] "" EVC
+
+BO_ 1498 EVC_TX_0x5DA_CAN0_Veh: 7 EVC
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1518 EVC_RX_0x5EE_CAN0_Veh: 1 Vehicle_ECU
+ SG_ Data_Byte0_d000a578 : 0|8@1+ (1,0) [0|255] "" EVC
+
+BO_ 1616 EVC_TX_0x650_CAN0_Veh: 5 EVC
+ SG_ Data_Byte0_d000a600 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte2_d000a602 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte4_d000a604 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1618 EVC_TX_0x652_CAN0_Veh: 8 EVC
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1620 EVC_TX_0x654_CAN0_Veh: 8 EVC
+ SG_ Data_Byte0_d000a5d8 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte1_d000a5d9 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte4_d000a5dc : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte5_d000a5dd : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte6_d000a5de : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1622 EVC_RX_0x656_CAN0_Veh: 1 Vehicle_ECU
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" EVC
+
+BO_ 1623 EVC_RX_0x657_CAN0_Veh: 1 Vehicle_ECU
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" EVC
+
+BO_ 1624 EVC_TX_0x658_CAN0_Veh: 8 EVC
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte5_d000a5fd : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1642 EVC_TX_0x66A_CAN0_Veh: 6 EVC
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1676 EVC_RX_0x68C_CAN0_Veh: 1 Vehicle_ECU
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" EVC
+
+BO_ 1784 EVC_RX_0x6F8_CAN0_Veh: 1 Vehicle_ECU
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" EVC
+
+BO_ 1794 EVC_RX_0x702_CAN0_Veh: 8 Vehicle_ECU
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" EVC
+ SG_ DAT_B1 : 8|8@1+ (1,0) [0|255] "" EVC
+ SG_ DAT_B2 : 16|8@1+ (1,0) [0|255] "" EVC
+ SG_ DAT_B3 : 24|8@1+ (1,0) [0|255] "" EVC
+ SG_ Data_Byte4_d000abcc : 32|8@1+ (1,0) [0|255] "" EVC
+ SG_ Data_Byte5_d000abcd : 40|8@1+ (1,0) [0|255] "" EVC
+ SG_ Data_Byte6_d000abce : 48|8@1+ (1,0) [0|255] "" EVC
+ SG_ Data_Byte7_d000abcf : 56|8@1+ (1,0) [0|255] "" EVC
+
+BO_ 1826 EVC_TX_0x722_CAN0_Veh: 8 EVC
+ SG_ DAT : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte3_d000abd3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DAT_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte5_d000abd5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte6_d000abd6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Data_Byte7_d000abd7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
