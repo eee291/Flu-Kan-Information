@@ -1,6 +1,3 @@
-# Flu-Kan-information-
-Some RE work. Information has to be double checked. 
-
 # This Repo Holds Notes for AI — 
 CAN Bus, UDS and ECUs Function Research
 
