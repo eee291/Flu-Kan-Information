@@ -1,4 +1,4 @@
-# This Repo Holds Notes for AI — 
+# This Repo Holds Notes and other RE work— 
 CAN Bus, UDS and ECUs Function Research
 
 Independent reverse-engineering notes, custom `.dbc` definitions, and Unified Diagnostic Services (UDS) behavioral documentation for **Z.E 22kwh Vehicles**.
