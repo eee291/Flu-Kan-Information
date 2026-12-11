@@ -1,0 +1,191 @@
+VERSION "293A0HB90C_GroundTruth"
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: LBC VCM PEB TESTER
+
+BO_ 341 LBC_FastStatus_155: 8 LBC
+ SG_ MaxChargeCurrent_Raw : 7|8@0+ (1,0) [0|200] "" VCM
+ SG_ HV_Interlock_Status : 15|2@0+ (1,0) [0|3] "" VCM
+ SG_ Pack_Current : 11|12@0+ (0.25,-500) [-500|500] "A" VCM
+ SG_ HV_Relay_Permit : 31|2@0+ (1,0) [0|3] "" VCM
+ SG_ HV_Level2_Failure : 29|2@0+ (1,0) [0|3] "" VCM
+ SG_ HV_Level1_Failure : 27|2@0+ (1,0) [0|3] "" VCM
+ SG_ Usable_SOC : 39|13@0+ (0.02,0) [0|100] "%" VCM
+ SG_ Pack_Voltage : 49|10@0+ (0.5,0) [0|500] "V" VCM
+
+BO_ 1060 LBC_LimitsAndTemps_424: 8 LBC
+ SG_ Cell_UV_PowerLimit : 7|2@0+ (1,0) [0|3] "" VCM
+ SG_ HV_Fault_Limit : 5|2@0+ (1,0) [0|3] "" VCM
+ SG_ Pack_LowV_Warn : 3|2@0+ (1,0) [0|3] "" VCM
+ SG_ Charge_End_Flag : 1|2@0+ (1,0) [0|3] "" VCM
+ SG_ OverTemp_Flag : 15|2@0+ (1,0) [0|3] "" VCM
+ SG_ Temp_Limit_Warn : 13|2@0+ (1,0) [0|3] "" VCM
+ SG_ Pack_HighV_Warn : 11|2@0+ (1,0) [0|3] "" VCM
+ SG_ Cell_OV_PowerLimit : 9|2@0+ (1,0) [0|3] "" VCM
+ SG_ Max_Charge_Power : 23|8@0+ (0.5,0) [0|56] "kW" VCM
+ SG_ Max_Discharge_Power : 31|8@0+ (0.5,0) [0|87.5] "kW" VCM
+ SG_ Min_Battery_Temp : 38|7@0+ (1,-40) [-40|80] "degC" VCM
+ SG_ SOH_Display : 46|7@0+ (1,0) [0|126] "%" VCM
+ SG_ LBC_Byte6_cRam03ffcf21 : 55|8@0+ (1,0) [0|255] "" VCM
+ SG_ Max_Battery_Temp : 62|7@0+ (1,-40) [-40|80] "degC" VCM
+
+BO_ 1061 LBC_StatusAndCells_425: 8 LBC
+ SG_ BMS_Operating_State : 5|3@0+ (1,0) [0|7] "" VCM
+ SG_ LBC_Refuse_To_Sleep : 2|2@0+ (1,0) [0|3] "" VCM
+ SG_ Available_Energy : 0|9@0+ (0.1,0) [0|50] "kWh" VCM
+ SG_ Isol_Diag_Authorization : 23|2@0+ (1,0) [0|3] "" VCM
+ SG_ HV_Connection_Request : 19|2@0+ (1,0) [0|3] "" VCM
+ SG_ HV_Isolation_Impedance_Raw : 31|14@0+ (1,0) [0|10000] "" VCM
+ SG_ Max_Cell_Voltage : 33|9@0+ (0.01,1) [1|6] "V" VCM
+ SG_ Min_Cell_Voltage : 48|9@0+ (0.01,1) [1|6] "V" VCM
+
+BO_ 1093 LBC_AltStatus_445: 7 LBC
+ SG_ LBC_Refuse_To_Sleep : 7|2@0+ (1,0) [0|3] "" VCM
+ SG_ HV_Connection_Request : 15|2@0+ (1,0) [0|3] "" VCM
+ SG_ HV_Level1_Failure : 13|2@0+ (1,0) [0|3] "" VCM
+ SG_ HV_Level2_Failure : 11|2@0+ (1,0) [0|3] "" VCM
+ SG_ HV_Relay_Permit : 9|2@0+ (1,0) [0|3] "" VCM
+ SG_ LBC_Byte2_cRam03ffcf21 : 23|8@0+ (1,0) [0|255] "" VCM
+ SG_ Max_Battery_Temp : 31|7@0+ (1,-40) [-40|80] "degC" VCM
+ SG_ Max_Cell_Voltage : 24|9@0+ (0.01,1) [1|6] "V" VCM
+ SG_ Min_Cell_Voltage : 47|9@0+ (0.01,1) [1|6] "V" VCM
+
+BO_ 1625 LBC_BatteryID_659: 4 LBC
+ SG_ BIN_BCD_Serial : 7|32@0+ (1,0) [0|4294967295] "" VCM
+
+BO_ 1059 VCM_WakeSleep_423: 8 VCM
+ SG_ ETS_SleepMode : 5|2@0+ (1,0) [0|3] "" LBC
+ SG_ WakeUp_Type : 3|2@0+ (1,0) [0|3] "" LBC
+ SG_ WakeUp_Sleep_Cmd : 1|2@0+ (1,0) [0|3] "" LBC
+ SG_ Sleep_Shutdown_Flag : 15|1@0+ (1,0) [0|1] "" LBC
+ SG_ VCM_Byte4_uRam03ffd002 : 39|8@0+ (1,0) [0|255] "" LBC
+
+BO_ 1062 VCM_OperatingReq_426: 8 VCM
+ SG_ Operating_Type_Req : 15|3@0+ (1,0) [0|7] "" LBC
+ SG_ Power_Relay_State : 17|2@0+ (1,0) [0|3] "" LBC
+ SG_ Vehicle_Mileage : 31|24@0+ (1,0) [0|16777214] "km" LBC
+
+BO_ 1695 VCM_VehicleID_69F: 8 VCM
+ SG_ Vehicle_ID : 7|32@0+ (1,0) [0|4294967295] "" LBC
+
+BO_ 406 PEB_MotorTorque_196: 8 PEB
+ SG_ MG_Torque : 31|9@0+ (1,-254) [-254|256] "Nm" LBC
+
+BO_ 415 PEB_MotorSpeed_19F: 8 PEB
+ SG_ MG_Speed_RPM : 23|12@0+ (10,-20000) [-20000|20940] "rpm" LBC
+
+BO_ 1947 Diag_LBC1_Request_79B: 8 TESTER
+ SG_ ISOTP_Req_Data : 7|64@0+ (1,0) [0|1.84467440737096E+019] "" LBC
+
+BO_ 1979 Diag_LBC1_Response_7BB: 8 LBC
+ SG_ ISOTP_Resp_Data : 7|64@0+ (1,0) [0|1.84467440737096E+019] "" TESTER
+
+CM_ BO_ 341 "TX every 10ms (FUN_00014af4 -> FUN_0002e1ce, Mailbox 0, RAM 0x03FFCFCC).";
+CM_ BO_ 1060 "TX every 100ms (FUN_00014f82 -> FUN_0002e1ce, Mailbox 1, RAM 0x03FFCFD4).";
+CM_ BO_ 1061 "TX every 100ms (FUN_000157b8 -> FUN_0002e1ce, Mailbox 2, RAM 0x03FFCFDC).";
+CM_ BO_ 1093 "Packed every 100ms into 7B buffer 0x03FFCFEC (FUN_00015bfe, Mailbox 4 in FUN_0002e4fa); NOT transmitted by FUN_0002e1ce on HB90C.";
+CM_ BO_ 1625 "TX every 1000ms (FUN_00015b8a -> FUN_0002e1ce, Mailbox 3, DLC=4, RAM 0x03FFCFE4).";
+CM_ BO_ 1059 "RX Mailbox 16 (FUN_0002e8fe -> FUN_00016232, RAM 0x03FFDC84).";
+CM_ BO_ 1062 "RX Mailbox 17 (FUN_0002e94e -> FUN_00016406, RAM 0x03FFDC94).";
+CM_ BO_ 1695 "RX Mailbox 18 (FUN_0002e9b0 -> FUN_00016674, RAM 0x03FFDCA4).";
+CM_ BO_ 406 "RX Mailbox 19 (FUN_0002ea12 -> FUN_0001609c, RAM 0x03FFDCB4).";
+CM_ BO_ 415 "RX Mailbox 20 (FUN_0002ea74 -> FUN_0001615c, RAM 0x03FFDCC4).";
+CM_ BO_ 1947 "RX Mailbox 21 ISO-TP Diagnostic Request (LBC2 uses 0x796). LBC responds with Flow Control 30 01 00 (BS=1).";
+CM_ BO_ 1979 "TX Mailbox 5 ISO-TP Diagnostic Response (LBC2 uses 0x7B6).";
+
+CM_ SG_ 341 MaxChargeCurrent_Raw "uRam03ffcfc4 = sRam03ffd4bc / 3 (clamped 0..200; active only in Charge states 0x1F/0x20 when not ChargeEnd; 255=Invalid).";
+CM_ SG_ 341 Pack_Current "uRam03ffcfac = (uRam03ffd65c_mA + 500000) / 250 (clamped 0..4000; 4095=Invalid).";
+CM_ SG_ 341 Usable_SOC "uRam03ffd016 = min(uRam03ffd0bc, 5000); 8191=Invalid.";
+CM_ SG_ 341 Pack_Voltage "uRam03ffd018 = min(uRam03ffd660_10mV / 50, 1000); 1023=Invalid.";
+CM_ SG_ 1060 Max_Charge_Power "uRam03ffcfbb = min(uRam03ffd568_10W / 50, 112); 255=Invalid.";
+CM_ SG_ 1060 Max_Discharge_Power "uRam03ffcfbc = min(uRam03ffd566_10W / 50, 175); 255=Invalid.";
+CM_ SG_ 1060 Min_Battery_Temp "uRam03ffcfbd = cRam03ffd666 + 40 (clamped 0..120; 127=Invalid).";
+CM_ SG_ 1060 SOH_Display "bRam03ffcfbe = bRam03ffbc94 >> 1 (clamped 0..126; 127=Invalid).";
+CM_ SG_ 1060 LBC_Byte6_cRam03ffcf21 "cRam03ffcf21 (255=Invalid).";
+CM_ SG_ 1060 Max_Battery_Temp "uRam03ffcfbf = cRam03ffd665 + 40 (clamped 0..120; 127=Invalid).";
+CM_ SG_ 1061 Available_Energy "uRam03ffcfb2 (clamped 0..500; 511=Invalid).";
+CM_ SG_ 1061 HV_Isolation_Impedance_Raw "uRam03ffd020 interpolated from ADC sRam03ffd736 via ROM table 0x101C8/0x101E8 (clamped 0..10000; 16383=Invalid).";
+CM_ SG_ 1061 Max_Cell_Voltage "sRam03ffcfae = (sRam03ffd67e_mV - 1000) / 10 (clamped 0..500; 511=Invalid).";
+CM_ SG_ 1061 Min_Cell_Voltage "sRam03ffcfb0 = (sRam03ffd680_mV - 1000) / 10 (clamped 0..500; 511=Invalid).";
+CM_ SG_ 1625 BIN_BCD_Serial "uRam03ffb18c built by FUN_0005ca38: 0x1 prefix + low nibbles of BIN ASCII bytes 0x3ffb0d4[11..17].";
+CM_ SG_ 1059 Sleep_Shutdown_Flag "Stored into bRam03ffcff5 bit 6; triggers State 0x0B -> 0x64 shutdown in FUN_00050e7a.";
+CM_ SG_ 1062 Vehicle_Mileage "uRam03ffd00c (16777215 / 0xFFFFFF = Invalid).";
+CM_ SG_ 1695 Vehicle_ID "iRam03ffcffc (0xFFFFFFFF = Invalid; logged in Quick Drop LID 21 06).";
+CM_ SG_ 406 MG_Torque "uRam03ffd004 = raw - 254 (internal clamp -300..+300 Nm; 511=Invalid).";
+CM_ SG_ 415 MG_Speed_RPM "uRam03ffd006 = raw * 10 - 20000 (internal clamp -16384..+16382 rpm; 4095=Invalid).";
+
+VAL_ 341 MaxChargeCurrent_Raw 255 "Unavailable" ;
+VAL_ 341 HV_Interlock_Status 1 "Open" 2 "Closed" 3 "Unavailable" ;
+VAL_ 341 Pack_Current 4095 "Unavailable" ;
+VAL_ 341 HV_Relay_Permit 1 "Allowed" 2 "Not_Allowed" 3 "Unavailable" ;
+VAL_ 341 HV_Level2_Failure 1 "No_Failure" 2 "Level2_Failure" 3 "Unavailable" ;
+VAL_ 341 HV_Level1_Failure 1 "No_Failure" 2 "Level1_Failure" 3 "Unavailable" ;
+VAL_ 341 Usable_SOC 8191 "Unavailable" ;
+VAL_ 341 Pack_Voltage 1023 "Unavailable" ;
+VAL_ 1060 Cell_UV_PowerLimit 0 "Normal" 1 "Limited" 2 "Fault" 3 "Unavailable" ;
+VAL_ 1060 HV_Fault_Limit 1 "Normal" 2 "Fault" 3 "Unavailable" ;
+VAL_ 1060 Pack_LowV_Warn 0 "Normal" 1 "Warning" 2 "Fault" 3 "Unavailable" ;
+VAL_ 1060 Charge_End_Flag 1 "Not_Detected" 2 "Charge_End_Detected" ;
+VAL_ 1060 OverTemp_Flag 1 "Normal" 2 "OverTemp_Fault" 3 "Unavailable" ;
+VAL_ 1060 Temp_Limit_Warn 0 "Normal" 1 "Warning" 2 "Fault" 3 "Unavailable" ;
+VAL_ 1060 Pack_HighV_Warn 0 "Normal" 1 "Warning" 2 "Fault" 3 "Unavailable" ;
+VAL_ 1060 Cell_OV_PowerLimit 0 "Normal" 1 "Limited" 2 "Fault" 3 "Unavailable" ;
+VAL_ 1060 Max_Charge_Power 255 "Unavailable" ;
+VAL_ 1060 Max_Discharge_Power 255 "Unavailable" ;
+VAL_ 1060 Min_Battery_Temp 127 "Unavailable" ;
+VAL_ 1060 SOH_Display 127 "Unavailable" ;
+VAL_ 1060 Max_Battery_Temp 127 "Unavailable" ;
+VAL_ 1061 BMS_Operating_State 1 "Slow_Charge" 2 "Fast_Charge" 3 "Init" 4 "Transitory" 5 "Normal" 6 "Quick_Drop" 7 "Unavailable" ;
+VAL_ 1061 LBC_Refuse_To_Sleep 1 "Refuse_To_Sleep" 2 "Ready_To_Sleep" 3 "Unavailable" ;
+VAL_ 1061 Available_Energy 511 "Unavailable" ;
+VAL_ 1061 Isol_Diag_Authorization 1 "Allowed" 2 "Not_Allowed" 3 "Unavailable" ;
+VAL_ 1061 HV_Connection_Request 1 "Allowed" 2 "Not_Allowed" 3 "Unavailable" ;
+VAL_ 1061 HV_Isolation_Impedance_Raw 16383 "Unavailable" ;
+VAL_ 1061 Max_Cell_Voltage 511 "Unavailable" ;
+VAL_ 1061 Min_Cell_Voltage 511 "Unavailable" ;
+VAL_ 1093 LBC_Refuse_To_Sleep 1 "Refuse_To_Sleep" 2 "Ready_To_Sleep" 3 "Unavailable" ;
+VAL_ 1093 HV_Connection_Request 1 "Allowed" 2 "Not_Allowed" 3 "Unavailable" ;
+VAL_ 1093 HV_Level1_Failure 1 "No_Failure" 2 "Level1_Failure" 3 "Unavailable" ;
+VAL_ 1093 HV_Level2_Failure 1 "No_Failure" 2 "Level2_Failure" 3 "Unavailable" ;
+VAL_ 1093 HV_Relay_Permit 1 "Allowed" 2 "Not_Allowed" 3 "Unavailable" ;
+VAL_ 1093 Max_Battery_Temp 127 "Unavailable" ;
+VAL_ 1093 Max_Cell_Voltage 511 "Unavailable" ;
+VAL_ 1093 Min_Cell_Voltage 511 "Unavailable" ;
+VAL_ 1059 ETS_SleepMode 0 "Normal_Sleep" 1 "14V_Battery_Mgmt" 2 "Quick_Drop" 3 "Unavailable" ;
+VAL_ 1059 WakeUp_Sleep_Cmd 0 "Go_To_Sleep" 3 "Wake_Up" ;
+VAL_ 1062 Operating_Type_Req 0 "No_Request" 1 "Slow_Charge" 2 "Fast_Charge" 3 "Normal" 4 "Quick_Drop" ;
+VAL_ 1062 Power_Relay_State 0 "Precharge" 1 "Closed" 2 "Opened" 3 "Transitory" ;
+VAL_ 1062 Vehicle_Mileage 16777215 "Unavailable" ;
+VAL_ 406 MG_Torque 511 "Unavailable" ;
+VAL_ 415 MG_Speed_RPM 4095 "Unavailable" ;
